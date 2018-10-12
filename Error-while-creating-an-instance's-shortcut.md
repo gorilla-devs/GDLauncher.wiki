@@ -8,5 +8,7 @@ To be able to work correctly, the PowerShell must be installed on the system. Th
 
 For a complete list of supported systems, click [here](https://docs.microsoft.com/en-us/powershell/scripting/setup/windows-powershell-system-requirements?view=powershell-6)
 
+If you are sure your operating system meets the above requirements but still doesn't work, please refer to [this](https://github.com/gorilla-devs/GDLauncher/wiki/Troubleshooting)
+
 ## MacOS & Linux
 Work in progress
