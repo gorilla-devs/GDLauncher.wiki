@@ -1,4 +1,3 @@
-# Troubleshooting
 Sometimes it can happen that the launcher does not work as expected or randomly crashes.
 
 If that happens to you, don't worry. We got your back!
