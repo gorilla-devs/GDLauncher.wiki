@@ -1,4 +1,3 @@
-# Error while creating a shortcut
 In some cases it can happen that the launcher is not able to create the link of the instance on your desktop. This may be caused by quite a lot of factors.
 
 Internally the launcher uses the powershell (on Windows) and the default terminal (on MacOS and Linux).
