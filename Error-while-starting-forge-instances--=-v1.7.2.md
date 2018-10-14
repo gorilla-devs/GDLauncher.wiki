@@ -1,4 +1,3 @@
-# Error while starting forge instances <= v1.7.2
 Due to the evolutions of technology, it's really hard to maintain backward compatibility for all versions. Our launcher is new and it has been written from the ground up using no legacy code or technologies (unlike many other launchers).
 
 If you have issues running some old versions of Minecraft, try installing (on top of the one you already have installed) an older version of Java (Java 7 for example..). 
