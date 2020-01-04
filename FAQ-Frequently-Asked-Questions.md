@@ -93,17 +93,21 @@ It is "All the mods 4" i tried version 0.1.9. I have windows 10, gdl is 0.12.3, 
 
 **User:** I can't get the modpack to start. what is wrong? Vanilla and other packs work just fine.  
 
-**Support:** What pack is it and what version of the pack? Also posting logs with your questions regarding erros can help alot.  
+**Support:** What pack is it, what version of the pack, and What java version? Also posting logs with your questions regarding errors can help alot.  
 [How to View Console Logs](#how-to-open-and-view-the-console-in-gdl)  
+[Check Your Java Version](https://github.com/gorilla-devs/GDLauncher/wiki/Check-Java-Version) (doesn't show jvm ex: openj9)  
 
-**User:**  It's a 1.14.4 modpack. All The Mods 4 version 0.1.9 of the pack.  
+**User:**  It's a 1.14.4 modpack. All The Mods 4 version 0.1.9 of the pack. java is adopt openJ9 1.8.0_12.  
 
-**Support:** GDL has a known bug when running the installer for forge 1.13.2 and above.  
+**Support:** GDL (v0.12.3 and below) has a known bug when running the installer for forge 1.13.2 and above.  
 It is caused by having a space in the path used by the installer for forge.  
 This happens when your computer user account name has spaces in it.  
 like this: `C:\Users\First_Name Last_Name\AppData\Roaming\GDLauncher\instances\libraries`.  
 Simply changing where GDL stores these library files allows it to install. Twitch Has this same issue and moving it's stances location also fixes that.  
 Please follow the [Change instance folder location](#change-instance-folder-location) instructions.  
+
+**Also:** openJ9 does not work with forge 1.14 and above. You will have to install a different jvm(java).  
+[Java Installer Sources](#Java-64-bit-Installers)  
 
 ---
 
