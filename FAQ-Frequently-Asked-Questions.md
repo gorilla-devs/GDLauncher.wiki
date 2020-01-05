@@ -27,8 +27,8 @@ it will make it easier for others to provide better answers to your questions / 
   - What version of GDLauncher are you using?
   - What java version do you have installed?
   - Please provide a copy of the **FULL LOG FILES** (not the part you think is wrong in them) using pastin, githubgist, or other service that allows you to upload the contents of or the files them selves.
-    - See this link for log file location for [GDLauncher](https://github.com/gorilla-devs/GDLauncher/wiki/Troubleshooting).  
-    - If the error is happening before minecraft, we need the [GDLauncher logs](https://github.com/gorilla-devs/GDLauncher/wiki/Troubleshooting).  
+    - See this link for log file location for [GDLauncher](https://github.com/gorilla-devs/GDLauncher/wiki/How-to-view-console-and-log-files).  
+    - If the error is happening before minecraft, we need the [GDLauncher logs](https://github.com/gorilla-devs/GDLauncher/wiki/How-to-view-console-and-log-files).  
     - If it is after minecraft shows up, we need the [minecraft logs](#how-to-easily-get-minecraft-log)   from the instance folder that minecraft makes.  
   - What minecraft version are you having trouble with? Or if you are trying to use a modpack, what is the name of the pack, and what version of it?  
   - Describe how  far along minecraft got in the process of starting? Examples List:  
