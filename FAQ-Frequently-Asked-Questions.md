@@ -5,9 +5,9 @@
 
 #### Section Links:  
   - [Provide Information for us to help you better](#what-we-need-to-know-to-help-you)  
-  - [How To Check Java Version](#how-To-check-java-version)  
-  - [View Console Logs](#how-to-open-and-view-the-console-in-gdl)  
-  - [Where Does GDL Save its log file](https://github.com/gorilla-devs/GDLauncher/wiki/Troubleshooting)  
+  - [How To Check Java Version](https://github.com/gorilla-devs/GDLauncher/wiki/Check-Java-Version)  
+  - [View Console Logs](https://github.com/gorilla-devs/GDLauncher/wiki/How-to-view-console-and-log-files)  
+  - [Where is GDLs log file?](https://github.com/gorilla-devs/GDLauncher/wiki/How-to-view-console-and-log-files)  
   - [GDL - Crash When Opening Settings](#crash-when-opening-settings)  
   - [Minecraft Doesn't Start Causes:](#why-does-minecraft-not-start)  
     - ["Could Not Create The Java Virtual Machine"](#could-not-create-the-java-virtual-machine)  
