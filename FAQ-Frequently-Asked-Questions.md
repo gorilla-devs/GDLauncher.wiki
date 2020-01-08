@@ -12,7 +12,8 @@
   - [Minecraft Doesn't Start Causes:](#why-does-minecraft-not-start)  
     - ["Could Not Create The Java Virtual Machine"](#could-not-create-the-java-virtual-machine)  
     - ["Java Not Found"](#java-not-found)  
-    - [Modded Minecraft 1.14.4 Modpacks Will Not Start](#modded-minecraft-1144-modpack-will-not-start)  
+    - [Game does not start, No error in console like the ones above](#not-starting-no-error-in-console)  
+    - ~~[Modded Minecraft 1.14.4 Modpacks Will Not Start](#modded-minecraft-1144-modpack-will-not-start)~~ (only affects 0.12.3 and below.)  
   - [Java Installer Sources](#Java-64-bit-Installers)  
   - [GDL - Change instance folder location](#change-instance-folder-location)  
   - [GDL - Open Instance Folder / Get to minecraft logs/crash-reports](#how-to-easily-get-minecraft-log)  
@@ -86,6 +87,17 @@ It is "All the mods 4" i tried version 0.1.9. I have windows 10, gdl is 0.12.3, 
 **User:** Java not found.  
 
 **Support:** GDL does not include a java version like the vanilla minecraft launcher or twitch (which uses the vanilla launcher to actually launch minecraft). It also does not install java, you will have to download and install a version of java to use. See The [Java Installer Section](#java-64-bit-installers).  
+
+---
+
+#### Not Starting No Error In Console
+
+**User:** I have tried installing and running both vanilla and modpacks, non of them start. I get no errors in the console.  
+
+**Support:** That sounds like maybe a bad java install, I recommend you uninstall any java versions listed on your control panel(windows) and download a fresh installer of a java 8 (1.8.0_XXX) 64-bit version of java. After that make sure GDL's `GDL settings > java > Java Custom Path` is pointing to where it installed.   
+**Support:** Using oracle as my example `C:\Program Files\Java\jre1.8.0_XXX\bin\java.exe` is my path to java.
+[Java Installer Sources](#Java-64-bit-Installers)
+[How to View Console Logs](#how-to-open-and-view-the-console-in-gdl)  
 
 ---  
 
