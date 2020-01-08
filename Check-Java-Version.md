@@ -6,9 +6,10 @@ Here is how to check what your system currently has as a default java version.
 
   - [Windows](#windows-check-java-version)
   - [Mac OSX](#macosx-check-java-version)
+  - [Mac OSX Java Locations](#macosx-java-locations)
   - [Linux](#linux-check-java-version)
 
----
+---  
 
 ### Windows Check Java Version
 
@@ -32,7 +33,7 @@ It will display a text response along the lines of this.
 
 This shows the version is 1.8.0_221 (java 8, the second number is the consumer displayed name when you download and install it), and it is Hotspot JVM 64-bit version. Other version of java might display a different response but should be very similar.
 
----
+---  
 
 ### MacOSX Check Java Version
 
@@ -54,11 +55,58 @@ Click over to the Update tab in the java control panels window.
 The version should be listed here.  
 `Java 8 Update 151` is the one shown in this example. So when asked for the version of java I have, I would respond with that.
 
----
+---  
+
+### MacOSX Java Locations  
+
+One of the main locations where java versions are installed on OSX is:  
+`/Library/Java/JavaVirtualMachines/`  
+Note: that is for JDKs not JREs.  
+![Screen Shot 2020-01-08 at 3 58 54 PM](https://user-images.githubusercontent.com/8376628/72023116-e9948100-3269-11ea-9b80-477f1d913373.png)  
+
+Any folders inside this folder should be a valid version of java.  
+Example version: `jdk1.8.0_212.jdk`  
+![Screen Shot 2020-01-08 at 4 00 43 PM](https://user-images.githubusercontent.com/8376628/72023124-ec8f7180-3269-11ea-88a5-96a58882154b.png)  
+
+Your GDL settings probably have something like this set:  
+`/usr/bin/java`  
+![Screen Shot 2020-01-08 at 4 01 20 PM](https://user-images.githubusercontent.com/8376628/72023134-f44f1600-3269-11ea-8eac-93b51825cc61.png)  
+
+Click the folder icon to the right of "Java custom Path" and nativate to the path: `/Library/Java/JavaVirtualMachines/jdk1.8.0_XXX.jdk/Contents/Home/bin/java`  
+`XXX`= Replace with number from the folder shown above for `JavaVirtualMachines`.  
+
+<br>
+<br>
+<br>
+<br>
+
+Refernce: [AdoptOpenJDK for Mac](https://adoptopenjdk.net/installation.html#macos-pkg) down at the bottom.  
+
+---  
+
+### Other MacOSX Commands
+
+In Terminal:  
+`whereis java`  
+output should be: `/usr/bin/java` 
+
+---  
+
+In Terminal:  
+`/usr/libexec/java_home`  
+Example output: `/Library/Java/JavaVirtualMachines/jdk1.8.0_XXX.jdk/Contents/Home`  
+
+Use `/usr/libexec/java_home -v 1.8` command on a terminal shell to figure out where is your java 1.8 home directory.  
+
+If you just want to find out the home directory of your most recent version of java, omit the version. e.g. `/usr/libexec/java_home`  
+
+---  
 
 ### Linux Check Java Version
 
   1. Open a Linux command prompt.
   2. Enter the command `java -version`.
   3. If Java version is installed on your system, you see a Java installed response. Check the version number in the message.
-  4. If Java is not installed on your system, use your package manager (DPKG, APT, YUM, ETC) to install the correct version that matches your applications min/max version requirements. OpenJRE / OpenJDK.
+  4. If Java is not installed on your system, use your package manager (DPKG, APT, YUM, ETC) to install the correct version that matches your applications min/max version requirements. OpenJRE / OpenJDK.  
+
+---  
