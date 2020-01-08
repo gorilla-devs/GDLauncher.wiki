@@ -12,7 +12,7 @@
   - [Minecraft Doesn't Start Causes:](#why-does-minecraft-not-start)  
     - ["Could Not Create The Java Virtual Machine"](#could-not-create-the-java-virtual-machine)  
     - ["Java Not Found"](#java-not-found)  
-    - [Game does not start, No error in console like the ones above](#not-starting-no-error-in-console)  
+    - [Game does not start, No error in console](#not-starting-no-error-in-console)  
     - ~~[Modded Minecraft 1.14.4 Modpacks Will Not Start](#modded-minecraft-1144-modpack-will-not-start)~~ (only affects 0.12.3 and below.)  
   - [Java Installer Sources](#Java-64-bit-Installers)  
   - [GDL - Change instance folder location](#change-instance-folder-location)  
