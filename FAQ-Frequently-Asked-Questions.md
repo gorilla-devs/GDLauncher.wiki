@@ -134,8 +134,9 @@ Please follow the [Change instance folder location](#change-instance-folder-loca
 [How to View Console Logs](https://github.com/gorilla-devs/GDLauncher/wiki/How-to-view-console-and-log-files)  
 
 **User:** I get this:  
-``` java
-12:59:13.323 › java.lang.ClassCastException: class jdk.internal.loader.ClassLoaders$AppClassLoader cannot be cast to class java.net.URLClassLoader (jdk.internal.loader.ClassLoaders$AppClassLoader and java.net.URLClassLoader are in module java.base of loader 'bootstrap')
+```
+[error] Exception in thread "main"
+[error] java.lang.ClassCastException: class jdk.internal.loader.ClassLoaders$AppClassLoader cannot be cast to class java.net.URLClassLoader (jdk.internal.loader.ClassLoaders$AppClassLoader and java.net.URLClassLoader are in module java.base of loader 'bootstrap')
 at net.minecraft.launchwrapper.Launch.(Launch.java:34)
 at net.minecraft.launchwrapper.Launch.main(Launch.java:28)
 ```
