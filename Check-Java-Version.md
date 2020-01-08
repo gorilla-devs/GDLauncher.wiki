@@ -51,7 +51,8 @@ Click over to the Update tab in the java control panels window.
 
 ![chrome_fE0pAQbtTr](https://user-images.githubusercontent.com/8376628/70386891-44e70100-1996-11ea-9b0c-06d3142511b1.png)
 
-The version should be listed here.
+The version should be listed here.  
+`Java 8 Update 151` the one shown in this example. So when asked for the version of java I have, I would respond with that.
 
 ---
 
