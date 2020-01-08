@@ -50,10 +50,10 @@ It is "All the mods 4" i tried version 0.1.9. I have windows 10, gdl is 0.12.3, 
 ---  
 
 ### How to open and view the console in GDL:  
-[How to get to the saved log files](https://github.com/gorilla-devs/GDLauncher/wiki/Troubleshooting). 
+[How to get to the saved log files](https://github.com/gorilla-devs/GDLauncher/wiki/How-to-view-console-and-log-files). 
 ![Example Image](https://i.imgur.com/VUy9i7R.png)  
 ![Example Image](https://i.imgur.com/uV2V0rT.png)  
-[How to get to the saved log files](https://github.com/gorilla-devs/GDLauncher/wiki/Troubleshooting).  
+[How to get to the saved log files](https://github.com/gorilla-devs/GDLauncher/wiki/How-to-view-console-and-log-files).  
  
 ---  
 
@@ -63,7 +63,7 @@ It is "All the mods 4" i tried version 0.1.9. I have windows 10, gdl is 0.12.3, 
 **User:** I just installed GDL and minecraft does not start. how do i fix?  
 
 **Support:** Could be a couple of things. What error messages are you getting in the console?  
-[How to View Console Logs](#how-to-open-and-view-the-console-in-gdl)  
+[How to View Console Logs](https://github.com/gorilla-devs/GDLauncher/wiki/How-to-view-console-and-log-files)  
 
 **User:** I have this message:  
 
@@ -82,7 +82,7 @@ It is "All the mods 4" i tried version 0.1.9. I have windows 10, gdl is 0.12.3, 
 **User:** I just installed GDL and minecraft does not start. how do i fix?  
 
 **Support:** Could be a couple of things. What error messages are you getting in the console?  
-[How to View Console Logs](#how-to-open-and-view-the-console-in-gdl)  
+[How to View Console Logs](https://github.com/gorilla-devs/GDLauncher/wiki/How-to-view-console-and-log-files)  
 
 **User:** Java not found.  
 
@@ -98,16 +98,18 @@ It is "All the mods 4" i tried version 0.1.9. I have windows 10, gdl is 0.12.3, 
 **Support:** Using oracle as my example `C:\Program Files\Java\jre1.8.0_XXX\bin\java.exe` is my path to java.  
 **Support:** `C:\Program Files (x86)\Common Files\Oracle\Java\javapath\java.exe` is another valid path to java but this is a file that points to the real install location.  
 [Java Installer Sources](#Java-64-bit-Installers)  
-[How to View Console Logs](#how-to-open-and-view-the-console-in-gdl)  
+[How to View Console Logs](https://github.com/gorilla-devs/GDLauncher/wiki/How-to-view-console-and-log-files)  
 
 ---  
 
 #### Modded Minecraft 1.14.4 Modpack Will Not Start  
 
+#### **Note:** This is about GDL 0.12.3 and below.
+
 **User:** I can't get the modpack to start. what is wrong? Vanilla and other packs work just fine.  
 
 **Support:** What pack is it, what version of the pack, and What java version? Also posting logs with your questions regarding errors can help alot.  
-[How to View Console Logs](#how-to-open-and-view-the-console-in-gdl)  
+[How to View Console Logs](https://github.com/gorilla-devs/GDLauncher/wiki/How-to-view-console-and-log-files)  
 [Check Your Java Version](https://github.com/gorilla-devs/GDLauncher/wiki/Check-Java-Version) (doesn't show jvm ex: openj9)  
 
 **User:**  It's a 1.14.4 modpack. All The Mods 4 version 0.1.9 of the pack. java is adopt openJ9 1.8.0_12.  
@@ -129,7 +131,7 @@ Please follow the [Change instance folder location](#change-instance-folder-loca
 **User:** I can not get any of my instances with forge to work. What is wrong with GDL?  
 
 **Support:** Could be a couple of things. What error messages are you getting in the console?  
-[How to View Console Logs](#how-to-open-and-view-the-console-in-gdl)  
+[How to View Console Logs](https://github.com/gorilla-devs/GDLauncher/wiki/How-to-view-console-and-log-files)  
 
 **User:** I get this:  
 ``` java
@@ -178,12 +180,13 @@ at net.minecraft.launchwrapper.Launch.main(Launch.java:28)
 ---  
 #### Crash When Opening Settings  
 
-**User:** GDL crashes when i try to access the settings (cog/gear icon) ![Settings Cog](https://user-images.githubusercontent.com/8376628/70577122-746a5900-1ba2-11ea-9338-ba1f46124d1d.png) and displays ![this error message](https://i.imgur.com/7wDTRGO.png). How do i fix this?  
+**User:** GDL crashes when i try to access the settings (cog/gear icon) ![Settings Cog](https://user-images.githubusercontent.com/8376628/70577122-746a5900-1ba2-11ea-9338-ba1f46124d1d.png) and displays ![Creeper Error Page](https://i.imgur.com/7wDTRGO.png). How do i fix this?  
 
 **Support:** This is a known bug in GDL v0.12.3 and below. It is unable to read the mojang login token and is erroring out. The fix is really easy, all you have to do is login with your minecraft account again when you first start GDL instead of using the **Login As [Your Username]** button.  
-![Y0pRPPs1bD](https://user-images.githubusercontent.com/8376628/70577629-987a6a00-1ba3-11ea-8daa-192a6158365c.png)  
+![Log in Fields](https://user-images.githubusercontent.com/8376628/70577629-987a6a00-1ba3-11ea-8daa-192a6158365c.png)  
+
 If you need to log out this is where the button is:  
-![image](https://user-images.githubusercontent.com/8376628/71512880-fee3d580-288f-11ea-8166-d575bd0a6cec.png)  
+![Log Out Button](https://user-images.githubusercontent.com/8376628/71512880-fee3d580-288f-11ea-8166-d575bd0a6cec.png)  
 
 ---  
 
@@ -202,10 +205,11 @@ If you need to log out this is where the button is:
 ---  
 
 #### How To Check Java Version  
-  - [All Instructions](https://gist.github.com/TOLoneWolf/46241623ca876de5e7a878b099aab770)  
-    - [Windows](https://gist.github.com/TOLoneWolf/46241623ca876de5e7a878b099aab770#windows-check-java-version)  
-    - [Mac OSX](https://gist.github.com/TOLoneWolf/46241623ca876de5e7a878b099aab770#macosx-check-java-version)  
-    - [Linux](https://gist.github.com/TOLoneWolf/46241623ca876de5e7a878b099aab770#linux-check-java-version)  
+
+  - [All OS Instructions](https://github.com/gorilla-devs/GDLauncher/wiki/Check-Java-Version)  
+    - [Windows](https://github.com/gorilla-devs/GDLauncher/wiki/Check-Java-Version#windows-check-java-version)  
+    - [Mac OSX](https://github.com/gorilla-devs/GDLauncher/wiki/Check-Java-Version#macosx-check-java-version)  
+    - [Linux](https://github.com/gorilla-devs/GDLauncher/wiki/Check-Java-Version#linux-check-java-version)  
 
 ---
 #### How To Easily Get Minecraft Log
