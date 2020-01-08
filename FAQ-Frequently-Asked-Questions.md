@@ -14,6 +14,7 @@
     - ["Java Not Found"](#java-not-found)  
     - [Game does not start, No error in console](#not-starting-no-error-in-console)  
     - ~~[Modded Minecraft 1.14.4 Modpacks Will Not Start](#modded-minecraft-1144-modpack-will-not-start)~~ (only affects 0.12.3 and below.)  
+    - [Any instance with forge does not launch](#any-instance-with-forge-does-not-launch)
   - [Java Installer Sources](#Java-64-bit-Installers)  
   - [GDL - Change instance folder location](#change-instance-folder-location)  
   - [GDL - Open Instance Folder / Get to minecraft logs/crash-reports](#how-to-easily-get-minecraft-log)  
@@ -126,7 +127,7 @@ Please follow the [Change instance folder location](#change-instance-folder-loca
 
 ---
 
-#### Any instance with Forge does not launch  
+#### Any instance with forge does not launch  
 
 **User:** I can not get any of my instances with forge to work. What is wrong with GDL?  
 
