@@ -92,11 +92,12 @@ It is "All the mods 4" i tried version 0.1.9. I have windows 10, gdl is 0.12.3, 
 
 #### Not Starting No Error In Console
 
-**User:** I have tried installing and running both vanilla and modpacks, non of them start. I get no errors in the console.  
+**User:** I have tried installing and running both vanilla and modpacks, none of them start. I get no errors in the console ether.  
 
-**Support:** That sounds like maybe a bad java install, I recommend you uninstall any java versions listed on your control panel(windows) and download a fresh installer of a java 8 (1.8.0_XXX) 64-bit version of java. After that make sure GDL's `GDL settings > java > Java Custom Path` is pointing to where it installed.   
-**Support:** Using oracle as my example `C:\Program Files\Java\jre1.8.0_XXX\bin\java.exe` is my path to java.
-[Java Installer Sources](#Java-64-bit-Installers)
+**Support:** That sounds like a problem with the java install. I recommend you uninstall any java versions listed on your control panel(windows) and download a fresh installer of a java 8 (1.8.0_XXX) 64-bit version of java. After that make sure GDL's `GDL settings > java > Java Custom Path` is pointing to where it installed.   
+**Support:** Using oracle as my example `C:\Program Files\Java\jre1.8.0_XXX\bin\java.exe` is my path to java.  
+**Support:** `C:\Program Files (x86)\Common Files\Oracle\Java\javapath\java.exe` is another valid path to java but this is a file that points to the real install location.  
+[Java Installer Sources](#Java-64-bit-Installers)  
 [How to View Console Logs](#how-to-open-and-view-the-console-in-gdl)  
 
 ---  
