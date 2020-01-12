@@ -10,6 +10,7 @@
   - [Where is GDLs log file?](https://github.com/gorilla-devs/GDLauncher/wiki/How-to-view-console-and-log-files)  
   - [GDL - Crash When Opening Settings](#crash-when-opening-settings)  
   - [Minecraft Doesn't Start Causes:](#why-does-minecraft-not-start)  
+    - [Not starting no error in console](#not-starting-no-error-in-console)
     - ["Could Not Create The Java Virtual Machine"](#could-not-create-the-java-virtual-machine)  
     - ["Java Not Found"](#java-not-found)  
     - [Game does not start, No error in console](#not-starting-no-error-in-console)  
