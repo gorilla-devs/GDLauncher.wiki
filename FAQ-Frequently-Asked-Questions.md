@@ -13,7 +13,7 @@ Check the **[Console >_][ConsoleAndLog]** and compare the error to the ones list
 
 #### Section Links:  
   - [Provide Information for us to help you better](#what-we-need-to-know-to-help-you)  
-  - [How To Check Your Java Version](/Check-Java-Version)  
+  - [How To Check Your Java Version](Check-Java-Version)  
   - [GDL - Console and Logs files][ConsoleAndLog]  
   - [GDL - Where is GDLs log file?][ConsoleAndLog]  
   - [GDL - Crash When Opening Settings](#crash-when-opening-settings)  
@@ -26,7 +26,7 @@ Check the **[Console >_][ConsoleAndLog]** and compare the error to the ones list
     - [Any instance with forge does not launch - [error] Exception in thread "main"](#any-instance-with-forge-does-not-launch)  
     - [The command line is too long](#the-command-line-is-too-long)  
   - [Java Installer Sources](#Java-64-bit-Installers)  
-  - [GDL - Change instance folder location](/ChangeInstanceFolderLocation)  
+  - [GDL - Change instance folder location](ChangeInstanceFolderLocation)  
   - [GDL - Open Instance Folder / Get to minecraft logs/crash-reports](#how-to-easily-get-minecraft-log)  
 
 ---  
@@ -114,7 +114,7 @@ It is "All the mods 4" i tried version 0.1.9. I have windows 10, gdl is 0.12.3, 
 
 **Support:** What pack is it, what version of the pack, and What java version? Also posting logs with your questions regarding errors can help alot.  
 [How to View The Console][ConsoleAndLog]  
-[Check Your Java Version](/Check-Java-Version) (doesn't show jvm ex: openj9)  
+[Check Your Java Version](Check-Java-Version) (doesn't show jvm ex: openj9)  
 
 **User:**  It's a 1.14.4 modpack. All The Mods 4 version 0.1.9 of the pack. java is adopt openJ9 1.8.0_12.  
 
@@ -220,16 +220,16 @@ If you need to log out this is where the button is:
 
 #### How To Check Java Version  
 
-  - [All OS Instructions](/Check-Java-Version)  
-    - [Windows](/Check-Java-Version#windows-check-java-version)  
-    - [Mac OSX](/Check-Java-Version#macosx-check-java-version)  
-    - [Linux](/Check-Java-Version#linux-check-java-version)  
+  - [All OS Instructions](Check-Java-Version)  
+    - [Windows](Check-Java-Version#windows-check-java-version)  
+    - [Mac OSX](Check-Java-Version#macosx-check-java-version)  
+    - [Linux](Check-Java-Version#linux-check-java-version)  
 
 ---  
 
 #### How To Easily Get Minecraft Log
 Right click on the instance you want to open the folder for, a contexual menu will appear and select open folder.  
-![GDLauncher_Q2UQwNGk9B](/img/faq-frequently-asked-questions/instanceOpenFolder.png)  
+![GDLauncher_Q2UQwNGk9B](img/faq-frequently-asked-questions/instanceOpenFolder.png)  
 
 From here you can easily find the **logs folder** which will contain any logs minecraft makes when it runs.
 Also the **crash-reports folder** should contain a log file with the reason it crashed.
