@@ -11,7 +11,7 @@ Next open GDL's settings ( gear /cog icon )
 ![settingsGear](img/move-instance-folder/settingsGear.png)  
 
 Go to the **instances** tab.  
-Chantge the **Override Default Instances Path** toggle switch to on.  
+Change the **Override Default Instances Path** toggle switch to on.  
 A new section will appear: **Instances Custom Path**.    
 Change the **Instances Custom Path** to the folder you made above by ether typing in the path or clicking on the folder icon to the right.  
 ![settingsInstancePath](img/move-instance-folder/settingsInstancePath.png)  

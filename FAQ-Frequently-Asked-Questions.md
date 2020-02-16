@@ -208,13 +208,13 @@ Here is how to do that and keep your current instances.
 
 #### Crash When Opening Settings  
 
-**User:** GDL crashes when i try to access the settings (cog/gear icon) ![Settings Cog](img\faq-frequently-asked-questions/gearCog.png) and displays ![Creeper Error Page](img\faq-frequently-asked-questions/gdlCrashCeeper.png). How do i fix this?  
+**User:** GDL crashes when i try to access the settings (cog/gear icon) ![Settings Cog](img/faq-frequently-asked-questions/gearCog.png) and displays ![Creeper Error Page](img/faq-frequently-asked-questions/gdlCrashCeeper.png). How do i fix this?  
 
 **Support:** This is a known bug in GDL v0.12.3 and below. It is unable to read the mojang login token and is erroring out. The fix is really easy, all you have to do is login with your minecraft account again when you first start GDL instead of using the **Login As [Your Username]** button.  
-![Login Fields](img\faq-frequently-asked-questions/loginCredsDontAsUser.png)  
+![Login Fields](img/faq-frequently-asked-questions/loginCredsDontAsUser.png)  
 
 If you need to log out this is where the button is:  
-![Log Out Button](img\faq-frequently-asked-questions/logoutButtonLocation.png)  
+![Log Out Button](img/faq-frequently-asked-questions/logoutButtonLocation.png)  
 
 ---  
 
