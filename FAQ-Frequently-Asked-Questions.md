@@ -18,6 +18,7 @@ Check the **[Console >_][ConsoleAndLog]** and compare the error to the ones list
   - [GDL - Where is GDLs log file?][ConsoleAndLog]  
   - [GDL - Crash When Opening Settings](#crash-when-opening-settings)  
   - [Why Minecraft Does Not Start - List Of Errors:](#why-does-minecraft-not-start)  
+    - [Not starting no error in console](#not-starting-no-error-in-console)
     - ["Could Not Create The Java Virtual Machine"](#could-not-create-the-java-virtual-machine)  
     - ["Java Not Found"](#java-not-found)  
     - [Game does not start, No error in console](#not-starting-no-error-in-console)  
