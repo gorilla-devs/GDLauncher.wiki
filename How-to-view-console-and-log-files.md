@@ -12,7 +12,7 @@ The File might show up as `log` or `log.log` depending on your systems settings.
 On the very top left of the launcher is `>_` clicking on this icon will open the devtools window.  
 <br />  
 
-![Example Image](https://i.imgur.com/VUy9i7R.png)  
+![Open Dev Tools](img/how-to-view-console-and-log-files/openDevTools.png)  
 
 <br />  
 <br />  
@@ -20,4 +20,4 @@ On the very top left of the launcher is `>_` clicking on this icon will open the
 <br />  
 Next click on the console tab in the windows that appears as shown.  
 
-![Example Image](https://i.imgur.com/uV2V0rT.png)  
+![Switch To Console Tab](img/how-to-view-console-and-log-files/switchToConsoleTab.png)  

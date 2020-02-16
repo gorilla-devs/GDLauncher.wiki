@@ -1,22 +1,31 @@
-# Gorilla Devs Launcher (GDL) - FAQ  
+# Gorilla Devs Launcher (GDLauncher / GDL) - FAQ  
 
 ---  
+
+[//]: # "This is a comment in markdown :)"
+[//]: # "To do more just use the same starting tag."
+
+[//]: # "Internal Link List below:"
+[ConsoleAndLog]: /How-to-view-console-and-log-files
+
 ---  
+Check the **[Console >_][ConsoleAndLog]** and compare the error to the ones listed below.  
 
 #### Section Links:  
   - [Provide Information for us to help you better](#what-we-need-to-know-to-help-you)  
-  - [How To Check Java Version](https://github.com/gorilla-devs/GDLauncher/wiki/Check-Java-Version)  
-  - [View Console Logs](https://github.com/gorilla-devs/GDLauncher/wiki/How-to-view-console-and-log-files)  
-  - [Where is GDLs log file?](https://github.com/gorilla-devs/GDLauncher/wiki/How-to-view-console-and-log-files)  
+  - [How To Check Your Java Version](/Check-Java-Version)  
+  - [GDL - Console and Logs files][ConsoleAndLog]  
+  - [GDL - Where is GDLs log file?][ConsoleAndLog]  
   - [GDL - Crash When Opening Settings](#crash-when-opening-settings)  
-  - [Minecraft Doesn't Start Causes:](#why-does-minecraft-not-start)  
+  - [Why Minecraft Does Not Start - List Of Errors:](#why-does-minecraft-not-start)  
     - ["Could Not Create The Java Virtual Machine"](#could-not-create-the-java-virtual-machine)  
     - ["Java Not Found"](#java-not-found)  
     - [Game does not start, No error in console](#not-starting-no-error-in-console)  
     - ~~[Modded Minecraft 1.14.4 Modpacks Will Not Start](#modded-minecraft-1144-modpack-will-not-start)~~ (only affects 0.12.3 and below.)  
-    - [Any instance with forge does not launch](#any-instance-with-forge-does-not-launch)
+    - [Any instance with forge does not launch - [error] Exception in thread "main"](#any-instance-with-forge-does-not-launch)  
+    - [The command line is too long](#the-command-line-is-too-long)  
   - [Java Installer Sources](#Java-64-bit-Installers)  
-  - [GDL - Change instance folder location](#change-instance-folder-location)  
+  - [GDL - Change instance folder location](/ChangeInstanceFolderLocation)  
   - [GDL - Open Instance Folder / Get to minecraft logs/crash-reports](#how-to-easily-get-minecraft-log)  
 
 ---  
@@ -24,16 +33,16 @@
 ### What We Need To Know To Help You  
 
 If you provide answers to these **basic** questions, 
-it will make it easier for others to provide better answers to your questions / help requests sooner with less questions, less chat spam etc.
+it will make it easier for others to provide better answers to your questions / help requests sooner with less back and forth questions/answers.
   - What Operating System (**OS**) are you using?
   - What version of GDLauncher are you using?
   - What java version do you have installed?
-  - Please provide a copy of the **FULL LOG FILES** (not the part you think is wrong in them) using pastin, githubgist, or other service that allows you to upload the contents of or the files them selves.
-    - See this link for log file location for [GDLauncher](https://github.com/gorilla-devs/GDLauncher/wiki/How-to-view-console-and-log-files).  
-    - If the error is happening before minecraft, we need the [GDLauncher logs](https://github.com/gorilla-devs/GDLauncher/wiki/How-to-view-console-and-log-files).  
-    - If it is after minecraft shows up, we need the [minecraft logs](#how-to-easily-get-minecraft-log)   from the instance folder that minecraft makes.  
+  - Please provide a copy of the **FULL LOG FILES** (not the part you think is wrong in them) using pastin, github gist, or other service that allows you to upload the contents of or the files them selves. 
+    - If the error is happening before Minecraft, we need the [GDLauncher logs][ConsoleAndLog].  
+    - If it is after Minecraft shows up, we need the [minecraft logs](#how-to-easily-get-minecraft-log) from the instance folder that minecraft makes.  
   - What minecraft version are you having trouble with? Or if you are trying to use a modpack, what is the name of the pack, and what version of it?  
-  - Describe how  far along minecraft got in the process of starting? Examples List:  
+  - Describe how far along Minecraft got in the process of starting?  
+  Examples List:  
     - Looks like nothing happened after (clicking launch / double clicked)?  
     - Got an error message?  
     - Did you see a minecraft window appear and have a loading bar before disappearing again?  
@@ -50,21 +59,14 @@ It is "All the mods 4" i tried version 0.1.9. I have windows 10, gdl is 0.12.3, 
 
 ---  
 
-### How to open and view the console in GDL:  
-[How to get to the saved log files](https://github.com/gorilla-devs/GDLauncher/wiki/How-to-view-console-and-log-files). 
-![Example Image](https://i.imgur.com/VUy9i7R.png)  
-![Example Image](https://i.imgur.com/uV2V0rT.png)  
-[How to get to the saved log files](https://github.com/gorilla-devs/GDLauncher/wiki/How-to-view-console-and-log-files).  
- 
----  
-
 ### Why Does Minecraft Not Start  
+
 #### Could Not Create The Java Virtual Machine  
 
 **User:** I just installed GDL and minecraft does not start. how do i fix?  
 
 **Support:** Could be a couple of things. What error messages are you getting in the console?  
-[How to View Console Logs](https://github.com/gorilla-devs/GDLauncher/wiki/How-to-view-console-and-log-files)  
+[How to View he Console][ConsoleAndLog]  
 
 **User:** I have this message:  
 
@@ -83,13 +85,13 @@ It is "All the mods 4" i tried version 0.1.9. I have windows 10, gdl is 0.12.3, 
 **User:** I just installed GDL and minecraft does not start. how do i fix?  
 
 **Support:** Could be a couple of things. What error messages are you getting in the console?  
-[How to View Console Logs](https://github.com/gorilla-devs/GDLauncher/wiki/How-to-view-console-and-log-files)  
+[How to View The Console][ConsoleAndLog]  
 
 **User:** Java not found.  
 
 **Support:** GDL does not include a java version like the vanilla minecraft launcher or twitch (which uses the vanilla launcher to actually launch minecraft). It also does not install java, you will have to download and install a version of java to use. See The [Java Installer Section](#java-64-bit-installers).  
 
----
+---  
 
 #### Not Starting No Error In Console
 
@@ -99,7 +101,7 @@ It is "All the mods 4" i tried version 0.1.9. I have windows 10, gdl is 0.12.3, 
 **Support:** Using oracle as my example `C:\Program Files\Java\jre1.8.0_XXX\bin\java.exe` is my path to java.  
 **Support:** `C:\Program Files (x86)\Common Files\Oracle\Java\javapath\java.exe` is another valid path to java but this is a file that points to the real install location.  
 [Java Installer Sources](#Java-64-bit-Installers)  
-[How to View Console Logs](https://github.com/gorilla-devs/GDLauncher/wiki/How-to-view-console-and-log-files)  
+[How to View The Console][ConsoleAndLog]  
 
 ---  
 
@@ -110,8 +112,8 @@ It is "All the mods 4" i tried version 0.1.9. I have windows 10, gdl is 0.12.3, 
 **User:** I can't get the modpack to start. what is wrong? Vanilla and other packs work just fine.  
 
 **Support:** What pack is it, what version of the pack, and What java version? Also posting logs with your questions regarding errors can help alot.  
-[How to View Console Logs](https://github.com/gorilla-devs/GDLauncher/wiki/How-to-view-console-and-log-files)  
-[Check Your Java Version](https://github.com/gorilla-devs/GDLauncher/wiki/Check-Java-Version) (doesn't show jvm ex: openj9)  
+[How to View The Console][ConsoleAndLog]  
+[Check Your Java Version](/Check-Java-Version) (doesn't show jvm ex: openj9)  
 
 **User:**  It's a 1.14.4 modpack. All The Mods 4 version 0.1.9 of the pack. java is adopt openJ9 1.8.0_12.  
 
@@ -125,14 +127,14 @@ Please follow the [Change instance folder location](#change-instance-folder-loca
 **Also:** openJ9 does not work with forge 1.14 and above. You will have to install a different jvm(java).  
 [Java Installer Sources](#Java-64-bit-Installers)  
 
----
+---  
 
 #### Any instance with forge does not launch  
 
 **User:** I can not get any of my instances with forge to work. What is wrong with GDL?  
 
 **Support:** Could be a couple of things. What error messages are you getting in the console?  
-[How to View Console Logs](https://github.com/gorilla-devs/GDLauncher/wiki/How-to-view-console-and-log-files)  
+[How to View The Console][ConsoleAndLog]  
 
 **User:** I get this:  
 ```
@@ -147,6 +149,30 @@ at net.minecraft.launchwrapper.Launch.main(Launch.java:28)
 
 ---  
 
+#### The command line is too long  
+
+**User:** Some 1.14.4 and 1.15.x packs do not start. What is up with that?
+
+**Support:** Is there an error message in the console?  
+[How to View The Console][ConsoleAndLog]  
+
+**User:** I get this red text in the console:  
+`The command line is too long`  
+
+**Support:** The reason for a long command is Minecraft has library files that need to be added to soimething called a classpath (minecraft forge adds more) in one big long command.  
+That means the length of the start up command is longer then what nodejs/electron (what GDL is made with) supports at the moment.  
+
+The current work around is to shorten the paths by moving the instances folder to directory closer to the drive letter.  
+Example default:  
+`C:\Users\LONG USER NAME\AppData\Roaming\GDLauncher\instances\etc...`  
+Shorter:  
+`C:\GDLauncher\instances\etc...`  
+
+Here is how to do that and keep your current instances.  
+[Change instance folder location](#change-instance-folder-location)  
+
+---  
+
  #### Java 64-bit Installers  
  Here are a few places to find a 64-bit version of java.  
  You will need 64-bit version to use anything above 4GB of ram.  
@@ -156,72 +182,59 @@ at net.minecraft.launchwrapper.Launch.main(Launch.java:28)
  **Notes:**  
  - [Java Virtual Machine (JVM)](https://www.javaworld.com/article/3272244/what-is-the-jvm-introducing-the-java-virtual-machine.html) - It basically translates the java code into native code for your specific operation system (OS). 
  - Java has [Long Term Support (LTS)](https://en.wikipedia.org/wiki/Long-term_support) versions, and only those should be used unless your a programmer. Currently [java's LTS versions are 8, 11, 17](https://en.wikipedia.org/wiki/Java_version_history)  (planned).  
+   **Minecraft forge** (the modloader) **only** supports use with **java 8** at this time, so don't use anything newer.  
 
+ The sources we recommended for java to use with Minecraft are:
 
   - **Installer Sources:**  
     - For windows:  
-      - AdoptOpenJDK: [OpenJDK 8 (LTS)](https://adoptopenjdk.net/). [(**Forge does not like OpenJ9 do not use it**)](https://i.imgur.com/ncn5Nno.png)  
-      - Amazon's openJDK [Corretto 8](https://aws.amazon.com/corretto/).  
+      - AdoptOpenJDK: [OpenJDK 8 (LTS)](https://adoptopenjdk.net/). [(**Forge does not like OpenJ9 do not use it**)](img/faq-frequently-asked-questions/minecraftForgeOpenJ9.png)  
+        default path: `C:\Program Files\AdoptOpenJDK\jdk-8.X.XXX.XX-hotspot\bin\java.exe`  
       - Oracle [Java 8 JRE](https://www.java.com/en/download/manual.jsp). Grab the one listed as: **Windows Offline (64-bit)**.  
-      - Azul OpenJDK: [Zulu Java 8 (LTS)](https://www.azul.com/downloads/zulu-community/?&version=java-8-lts&os=&os=windows&architecture=x86-64-bit&package=jdk).  
+        Default path: `C:\Program Files\Java\jre1.8.0_XXX\bin\java.exe`  
 
 
     - Mac OSX (Get the JDK not the JRE):  
-      - AdoptOpenJDK: [OpenJDK 8 (LTS)](https://adoptopenjdk.net/releases.html). [(**Forge does not like OpenJ9 do not use it**)](https://i.imgur.com/ncn5Nno.png)  
-      - Amazon's openJDK: [Corretto 8](https://aws.amazon.com/corretto/).  
+      - AdoptOpenJDK: [OpenJDK 8 (LTS)](https://adoptopenjdk.net/releases.html). [(**Forge does not like OpenJ9 do not use it**)](img/faq-frequently-asked-questions/minecraftForgeOpenJ9.png)  
       - Oracle [Java 8 JDK](https://www.java.com/en/download/manual.jsp).  
-      - Azul OpenJDK: [Zulu Java 8 (LTS)](https://www.azul.com/downloads/zulu-community/?&version=java-8-lts&os=&os=macos&architecture=x86-64-bit&package=jdk).  
 
 
     - Linux:  
-      - AdoptOpenJDK: [OpenJDK 8 (LTS)](https://adoptopenjdk.net/releases.html). [(**Forge does not like OpenJ9 do not use it**)](https://i.imgur.com/ncn5Nno.png)  
-      - Amazon's openJDK: [Corretto 8](https://aws.amazon.com/corretto/).  
-      - Azul OpenJDK: [Zulu Java 8 (LTS)](https://www.azul.com/downloads/zulu-community/?&version=java-8-lts&os=&os=linux&architecture=x86-64-bit&package=jdk).  
+      - AdoptOpenJDK: [OpenJDK 8 (LTS)](https://adoptopenjdk.net/releases.html). [(**Forge does not like OpenJ9 do not use it**)](img/faq-frequently-asked-questions/minecraftForgeOpenJ9.png)  
       - Oracle [Java 8 JDK](https://www.java.com/en/download/manual.jsp).  
 
 ---  
+
 #### Crash When Opening Settings  
 
-**User:** GDL crashes when i try to access the settings (cog/gear icon) ![Settings Cog](https://user-images.githubusercontent.com/8376628/70577122-746a5900-1ba2-11ea-9338-ba1f46124d1d.png) and displays ![Creeper Error Page](https://i.imgur.com/7wDTRGO.png). How do i fix this?  
+**User:** GDL crashes when i try to access the settings (cog/gear icon) ![Settings Cog](img\faq-frequently-asked-questions/gearCog.png) and displays ![Creeper Error Page](img\faq-frequently-asked-questions/gdlCrashCeeper.png). How do i fix this?  
 
 **Support:** This is a known bug in GDL v0.12.3 and below. It is unable to read the mojang login token and is erroring out. The fix is really easy, all you have to do is login with your minecraft account again when you first start GDL instead of using the **Login As [Your Username]** button.  
-![Log in Fields](https://user-images.githubusercontent.com/8376628/70577629-987a6a00-1ba3-11ea-8daa-192a6158365c.png)  
+![Login Fields](img\faq-frequently-asked-questions/loginCredsDontAsUser.png)  
 
 If you need to log out this is where the button is:  
-![Log Out Button](https://user-images.githubusercontent.com/8376628/71512880-fee3d580-288f-11ea-8166-d575bd0a6cec.png)  
-
----  
-
-#### Change Instance Folder Location  
-
-  - [Imgur Album](https://imgur.com/a/l63OppM)  
-  - Restart GDL after chaning this path to apply changes.
-.  
-.  
-.  
-.  
-.  
-.  
-
+![Log Out Button](img\faq-frequently-asked-questions/logoutButtonLocation.png)  
 
 ---  
 
 #### How To Check Java Version  
 
-  - [All OS Instructions](https://github.com/gorilla-devs/GDLauncher/wiki/Check-Java-Version)  
-    - [Windows](https://github.com/gorilla-devs/GDLauncher/wiki/Check-Java-Version#windows-check-java-version)  
-    - [Mac OSX](https://github.com/gorilla-devs/GDLauncher/wiki/Check-Java-Version#macosx-check-java-version)  
-    - [Linux](https://github.com/gorilla-devs/GDLauncher/wiki/Check-Java-Version#linux-check-java-version)  
+  - [All OS Instructions](/Check-Java-Version)  
+    - [Windows](/Check-Java-Version#windows-check-java-version)  
+    - [Mac OSX](/Check-Java-Version#macosx-check-java-version)  
+    - [Linux](/Check-Java-Version#linux-check-java-version)  
 
----
+---  
+
 #### How To Easily Get Minecraft Log
 Right click on the instance you want to open the folder for, a contexual menu will appear and select open folder.  
-![GDLauncher_Q2UQwNGk9B](https://user-images.githubusercontent.com/8376628/70662636-8f020800-1c5e-11ea-870b-5daae91b630a.png)  
+![GDLauncher_Q2UQwNGk9B](/img/faq-frequently-asked-questions/instanceOpenFolder.png)  
 
 From here you can easily find the **logs folder** which will contain any logs minecraft makes when it runs.
 Also the **crash-reports folder** should contain a log file with the reason it crashed.
 
----
+---  
+
 .  
 .  
 .  
@@ -247,9 +260,11 @@ Also the **crash-reports folder** should contain a log file with the reason it c
 .  
 .  
  
----
+---  
 
-Notes:  
-Helpful markdown info  
-[Markdown Cheat sheet](https://markdown-it.github.io/)  
-[images directly in gist guide](https://gist.github.com/kannankumar/4c613cac6d9db896062a16e1cc57d3e5)  
+Notes For Wiki Work:  
+[Markdown Syntax](https://daringfireball.net/projects/markdown/syntax#link)  
+[Github - Markdown Cheat Sheet](https://markdown-it.github.io/)  
+[Github Wiki - Markdown - Relative Image URL](https://stackoverflow.com/questions/15764242/is-it-possible-to-make-relative-link-to-image-in-a-markdown-file-in-a-gist/36313391#36313391)  
+
+[Gist - Directly Upload Image](https://gist.github.com/kannankumar/4c613cac6d9db896062a16e1cc57d3e5)  

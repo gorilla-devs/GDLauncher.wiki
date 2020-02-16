@@ -1,5 +1,5 @@
 ## How to get help  
-Check our [FAQ page](https://github.com/gorilla-devs/GDLauncher/wiki/FAQ-Frequently-Asked-Questions) to see if your question is answered in there. 
+Check our [FAQ page](/FAQ-Frequently-Asked-Questions) to see if your question is answered in there. 
  
 If you have questions on how to do something in GDL, you can ask in our [Discord](https://discord.gg/4cGYzen) or open an [issue here on github](https://github.com/gorilla-devs/GDLauncher/issues/new/choose).  
 

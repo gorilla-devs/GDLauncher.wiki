@@ -1,9 +1,9 @@
-# WELCOME TO THE HOME OF GDLAUNCHER
+# Welcome To GDLauncher!
 GDLauncher is a custom minecraft launcher focused on user experience and modding. If you wanna know more, click [here](https://github.com/gorilla-devs/GDLauncher/blob/master/README.md).
-### Download -> [GDLauncher Latest Release](https://github.com/gorilla-devs/GDLauncher/releases/latest)
+### Download -> [GDLauncher Latest Release](https://github.com/gorilla-devs/GDLauncher/releases/latest)  
 
-<img src="https://i.imgur.com/IFWSCJz.png" alt="HomeScreen"/>
-<img src="https://i.imgur.com/qvssfzE.png" alt="HomeScreen"/>
+![HomeScreen](/img/home/home.png)  
+![HomeScreen](/img/home/instances.png)  
 
 ## 🎨 Features (Working on)
 
@@ -14,11 +14,11 @@ GDLauncher is a custom minecraft launcher focused on user experience and modding
   - Vanilla, Forge and Curse modpacks download and autoupdater
   - Built-in manager for Minecraft servers
   - Cloud sync of game saves. With this you will never lose your saves again!
+  - Drag and drop instances wherever you like them, just like in your desktop
+  - Manage your minecraft skin directly from the launcher
+  - Directly connect to a server from the launcher using quick launch
 
 You can also:
   - Import and export modpacks from and to other launchers
-  - Drag and drop instances wherever you like them, just like in your desktop
   - Keep track of the time you played each instance
   - Add instances to the download queue, they will automatically download one after the other
-  - Manage your minecraft skin directly from the launcher
-  - Directly connect to a server from the launcher using quick launch
