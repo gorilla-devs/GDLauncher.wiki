@@ -6,7 +6,7 @@
 [//]: # "To do more just use the same starting tag."
 
 [//]: # "Internal Link List below:"
-[ConsoleAndLog]: /How-to-view-console-and-log-files
+[ConsoleAndLog]: How-to-view-console-and-log-files
 
 ---  
 Check the **[Console >_][ConsoleAndLog]** and compare the error to the ones listed below.  

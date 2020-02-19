@@ -18,7 +18,7 @@ Change the **Instances Custom Path** to the folder you made above by ether typin
 
 At this point you can close GDLauncher.  
 
-If you have installed some instances moving these folders over will save them to the new location for gdl to find.  
+If you have installed some instances, moving these folders over will save them to the new location for gdl to find.  
 Other wise you will have to download/install them again and all the other minecraft assets along with them.  
 ![moveFolders](img/move-instance-folder/moveFolders.png)  
 
