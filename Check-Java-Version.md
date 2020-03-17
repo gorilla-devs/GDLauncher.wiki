@@ -1,19 +1,19 @@
-### How to check the default version of java your system is using
+### How to check default java version  
 
 ---  
 
-More then one version of java can be installed on your system but one is the default one on the system path. Using other versions just require using the full path to them and not a generic JAVA_HOME or other path option.
+More then one version of java can be installed on your system, but one is the default if path is not overriden. Using other versions just require using the full path to them and not a generic JAVA_HOME or other path option.
 
 Here is how to check what your system currently has as a default java version.
 
-  - [Windows](#windows-check-java-version)  
-  - [Mac OSX](#macosx-check-java-version)  
-  - [Mac OSX Java Locations](#macosx-java-locations)  
-  - [Linux](#linux-check-java-version)  
+  - [Windows](#windows)  
+  - [Mac OSX](#macos)  
+  - [Mac OSX Java Locations](#macos-java-locations)  
+  - [Linux](#linux)  
 
 ---  
 
-### Windows Check Java Version  
+### Windows  
 
 Open your start menu and type in `CMD` to bring up the command prompt application and run it.  
 
@@ -37,33 +37,26 @@ This shows the version is 1.8.0_221 (java 8, the second number is the consumer d
 
 ---  
 
-### MacOSX Check Java Version  
+### MacOS  
 
 
-Top left click the apple logo > select System Preferences...  
+WIP - Needs new instructions for newer versions of MacOS. Old instructions do not work.
 
-![Apple System Prefs](img/check-java-version/appleMenuSystemPreferences.png)  
+just look in this folder:  
+`/Library/Java/JavaVirtualMachines/`
 
+In Terminal type:  
+`/usr/libexec/java_home`  
 
-There should be an icon for java in the prefence window that looks like this. Click and open it.  
-
-![System Prefs Java Icon](img/check-java-version/appleJavaIcon.png)  
-
-
-Click over to the Update tab in the java control panels window.  
-
-![System Prefs Java Update Tab](img/check-java-version/appleJavaUpdateTab.png)  
-
-The version should be listed here.  
-`Java 8 Update 151` is the one shown in this example. So when asked for the version of java I have, I would respond with that.  
+Possibly the default java 11 install in MacOS (dont want this for Modded minecraft):  
+`/System/Library/Frameworks/JavaVM.framework/Versions/Current/Commands/java`  
 
 ---  
 
-### MacOSX Java Locations  
+### MacOS Java Locations  
 
-One of the main locations where java versions are installed on OSX is:  
+Java will install in this location:  
 `/Library/Java/JavaVirtualMachines/`  
-Note: that is for JDKs not JREs.  
 ![appleJavaLocation1of2](img/check-java-version/appleJavaLocation1of2.png)  
 
 Any folders inside this folder should be a valid version of java.  
@@ -71,22 +64,20 @@ Example version: `jdk1.8.0_212.jdk`
 ![appleJavaLocation2of2](img/check-java-version/appleJavaLocation2of2.png)  
 
 Your GDL settings probably have something like this set:  
-`/usr/bin/java`  
-![gdlJavaJavaCustomPath](img/check-java-version/gdlJavaJavaCustomPath.png)  
+![/usr/bin/java](img/check-java-version/gdlJavaJavaCustomPath.png)  
 
-Click the folder icon to the right of "Java custom Path" and nativate to the path: `/Library/Java/JavaVirtualMachines/jdk1.8.0_XXX.jdk/Contents/Home/bin/java`  
-`XXX`= Replace with number from the folder shown above for `JavaVirtualMachines`.  
+Click the folder icon to the right of "Java custom Path" and nativate to the path: `/Library/Java/JavaVirtualMachines/adoptopenjdk-<version>.jdk/Contents/Home/bin/java`  
 
-<br>  
-<br>  
-<br>  
+`<version>` is a place holder. You need to replace it with the correct text like so:  
+`/Library/Java/JavaVirtualMachines/adoptopenjdk-8.jdk/Contents/Home/bin/java`  
+
 <br>  
 
 Refernce: [AdoptOpenJDK for Mac](https://adoptopenjdk.net/installation.html#macos-pkg) down at the bottom.  
 
 ---  
 
-### Other MacOSX Commands  
+### Other MacOS Commands  
 
 In Terminal:  
 `whereis java`  
@@ -104,11 +95,12 @@ If you just want to find out the home directory of your most recent version of j
 
 ---  
 
-### Linux Check Java Version  
+### Linux  
 
   1. Open a Linux command prompt.  
   2. Enter the command `java -version`.  
-  3. If Java version is installed on your system, you see a Java installed response. Check the version number in the message.  
-  4. If Java is not installed on your system, use your package manager (DPKG, APT, YUM, ETC) to install the correct version that matches your applications min/max version requirements. OpenJRE / OpenJDK.  
+  3. If Java is installed on your system, you will get a response that contains the version number in the message.  
+  4. If Java is not installed on your system, you will need to install one.  
+  [See this link for how to install java](java-64-bit-installers)  
 
 ---  
