@@ -73,7 +73,7 @@ Oracles site is hard to find the correct installer (which many users have failed
 
 ## **Windows**  
 
-Download the AdoptOpenJDK linked here: [OpenJDK 8 (LTS)][AdoptOpenJDK] if you have not ready done so.  
+Download the AdoptOpenJDK linked here: [OpenJDK 8 (LTS)][AdoptOpenJDK] if you have not already done so.  
 
 Run the installer.  
 Note the **Location**(path) the installer shows it is going to use. You will need this later in GDLaunchers settings.  
