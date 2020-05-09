@@ -8,4 +8,4 @@ There are a couple different ways to transfer the old style instances into the n
 
 [3. Creating a new instance with forge and moving everything over.  (Hard)(Don't have to redownload the mods)](upgrade-guide/NewForgeInstance)  
 
-[test](test/test)  
+[test](test/test2)  
