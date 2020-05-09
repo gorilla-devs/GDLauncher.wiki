@@ -6,7 +6,7 @@ There are a couple different ways to transfer the old style instances into the n
 2. Best results are with installing the modpack fresh and coping over the saves and settings.  (Mild)
 3. Creating a new instance with forge and moving everything over.  (Mild)(Don't have to redownload the mods)
 
-This guild is going to walk you through doing #2.  
+This guild is going to walk you through doing #1.  
 
 ---  
 
