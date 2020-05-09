@@ -8,6 +8,8 @@
 
 ---  
 
+## [First time using GDLauncher, click here.][JavaInstallers]  
+
 Check the **[Console >_][ConsoleAndLog]** and compare the error to the ones listed below.  
 
 #### Section Links:  
@@ -152,6 +154,7 @@ Please follow the [Change instance folder location](change-instance-folder-locat
 [How to View The Console][ConsoleAndLog]  
 
 ### Java 13  
+### Java 12
 
 **User:** I get this:  
 ```

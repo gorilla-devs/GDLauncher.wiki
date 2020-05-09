@@ -61,6 +61,8 @@ Vanilla Minecraft can work just fine with newer java versions (9 - 13), and that
 
 **OpenJ9** changes how some of the JVM code works to try and optimize memory use and speed of code. This breaks things that Forge uses in the default Java code base causing all kinds of trouble.  
 
+[cpw/modlauncher/forge/OpenJ9 forced crash commit](https://github.com/cpw/modlauncher/commit/1f9473a28ad910ef42539f7f789f63afa4cdbf8d)  
+
 <strong>[**Forge does not like Eclipse OpenJ9 JVM, do not use it**](img/java-64-bit-installers/minecraftForgeOpenJ9.png)</strong>  
 ![**Forge does not like Eclipse OpenJ9 JVM, do not use it**](img/java-64-bit-installers/minecraftForgeOpenJ9.png)
 
@@ -68,6 +70,13 @@ We suggest you use **AdoptOpenJDK HotSpot** instead of **Oracles Java**.
 Oracles site is hard to find the correct installer (which many users have failed at) causing trouble for lots of users.  
 **AdoptOpenJDK** is compiled from the same open source code as **Orcles Java**. The only diffence is Orcle makes a few minor additions and tweaks specific to their needs.
 
+
+---  
+
+Jump to the instructions:  
+- [Windows](#Windows)  
+- [MacOS](#macos)  
+- [Linux](#linux)  
 
 ---  
 
