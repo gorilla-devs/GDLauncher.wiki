@@ -55,7 +55,8 @@ Something like this:
 ## Re-Installing Modpack instances  
 
 1. Bottom left of the new GDL UI click the "+" icon button and click "Import Instance".  
-2. Name the instance or click the next arrow to except the default.
-3. It will now install the modpack.  
-4. repeat 1-3 for all the modpacks.
-5. Done.  
+2. click browse and select the exported modpack zip file you made above during backup.
+3. Name the instance or click the next arrow to except the default.
+4. It will now install the modpack.  
+5. repeat 1-4 for all the modpacks.
+6. Done.  
