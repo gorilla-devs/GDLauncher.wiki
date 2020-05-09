@@ -24,7 +24,7 @@ Something like this:
 4. Copy everything except config.json inside the instance folder to a new folder on your desktop.  
 5. Open the config.json with any text editor you have like notepad, wordpad, microsoft office, etc.
 6. look for sections called "version" and "forgeVersion" note those down for later.
-![config versions](../img/upgrade-guide/newforgeinstance/configVersions.png)
+![config versions](img/upgrade-guide/newforgeinstance/configVersions.png)
 7. Repeat 2-6 for every modpack you want to move over to the new GDL.  
 8. Done with backup.  
 
