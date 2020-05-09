@@ -7,3 +7,5 @@ There are a couple different ways to transfer the old style instances into the n
 [2. A fresh copy of the modpack and coping over the saves and options.txt.  (Mild)](upgrade-guide/CopyToNewModpack)  
 
 [3. Creating a new instance with forge and moving everything over.  (Hard)(Don't have to redownload the mods)](upgrade-guide/NewForgeInstance)  
+
+[test](test/test)  
