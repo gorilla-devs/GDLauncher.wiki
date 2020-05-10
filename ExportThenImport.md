@@ -1,9 +1,9 @@
-## Upgrade Guide for 0.12.4 -> X.X.X  
+## Upgrade Guide for 0.12.4 -> 1.X.X  
 
 There are a couple different ways to transfer the old style instances into the new.  
 
 1. export everything in your instances and import them.  (Easiest)
-2. Best results are with installing the modpack fresh and coping over the saves and settings.  (Mild)
+2. Best results are with installing the modpack fresh and copying over the saves and settings.  (Mild)
 3. Creating a new instance with forge and moving everything over.  (Mild)(Don't have to redownload the mods)
 
 This guild is going to walk you through doing #1.  
