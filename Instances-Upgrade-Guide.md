@@ -1,11 +1,9 @@
 ## Upgrade Guide for 0.12.4 -> 1.X.X
 
-Sadly instances for 0.12.4 are not compatible with the new 1.X.X update.
+Sadly instances for 0.12.4 are not compatible with the new 1.X.X update, but you can migrate them manually.
 
-There are a couple different ways to transfer the old style instances into the new.  
+When updating from **0.12.4** to **1.X.X**, the old launcher won't be removed, so you can **export old instances** and **import them into the new launcher**. This is the best way that we suggest using to migrate instances.
 
-[1. Export everything in your instances and then import them.  (Easiest)](ExportThenImport)  
+If export/import for some reasons won't work, you can still migrate them by copying the files.
 
-[2. A fresh copy of the modpack and copying over the saves and options.txt.  (Mild)](CopyToNewModpack)  
-
-[3. Creating a new instance with forge and moving everything over.  (Hard)(Don't have to redownload the mods)](NewForgeInstance)  
+There are a couple different ways to transfer the old style instances into the new. 
