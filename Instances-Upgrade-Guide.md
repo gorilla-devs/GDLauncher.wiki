@@ -6,7 +6,9 @@ Sadly instances for 0.12.4 are not compatible with the new 1.X.X update, but you
 
 When updating from **0.12.4** to **1.X.X**, the old launcher won't be removed, so you can **export old instances** and **import them into the new launcher**. This is the best way that we suggest using to migrate instances.
 
-## Instance Migration
+If you are unsure what to do, **join our [Discord](https://discord.gg/4cGYzen) and ask for help!**
+
+## Automatic Migration
 
 1) Open old GDLauncher
 2) Open new GDLauncher
@@ -20,6 +22,13 @@ If export/import for some reasons didn't work, you can still migrate them by cop
 1) Open old GDLauncher
 2) Open new GDLauncher
 3) For each instance in the old launcher, right click and select open folder. Then go ahead and copy the "saves" folder and "options.txt" file and paste them into a folder in your Desktop.
-4) Now go to the new launcher and create a new instance/modpack with the same versions as before.
 
- You can check the minecraft version here
+### If it's a modpack
+4) Now go to the new launcher and create a new modpack with the same versions as before by clicking the + icon and select "Browse Modpacks", then look for the same modpack and install it
+5) Right click the new instance and select "Open Folder"
+6) Paste the previously copied things in there ("saves" and "options.txt")
+
+### If it's not a modpack
+4) Check the minecraft version of the old instance by right clicking it on the old launcher, and the forge version by going into "Manage"
+5) Go to the new launcher, click the + icon and select "Empty Instance". Now select the same versions and install the instance.
+6) Paste the previously copied things in there ("saves" and "options.txt")
