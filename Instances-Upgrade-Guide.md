@@ -17,3 +17,9 @@ When updating from **0.12.4** to **1.X.X**, the old launcher won't be removed, s
 
 If export/import for some reasons didn't work, you can still migrate them by copying the files.
 ## Manual Migration
+1) Open old GDLauncher
+2) Open new GDLauncher
+3) For each instance in the old launcher, right click and select open folder. Then go ahead and copy the "saves" folder and "options.txt" file and paste them into a folder in your Desktop.
+4) Now go to the new launcher and create a new instance/modpack with the same versions as before.
+
+ You can check the minecraft version here
