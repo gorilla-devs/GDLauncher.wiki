@@ -1,6 +1,6 @@
 # Upgrade Guide for 0.12.4 -> 1.X.X
 
-Finally our biggest update every is out!
+Finally our biggest update is out!
 
 Sadly instances for 0.12.4 are not compatible with the new 1.X.X update, but you can migrate them manually.
 
