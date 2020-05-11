@@ -1,10 +1,12 @@
-## Upgrade Guide for 0.12.4 -> 1.X.X
+# Upgrade Guide for 0.12.4 -> 1.X.X
 
 Finally our biggest update every is out!
 
 Sadly instances for 0.12.4 are not compatible with the new 1.X.X update, but you can migrate them manually.
 
 When updating from **0.12.4** to **1.X.X**, the old launcher won't be removed, so you can **export old instances** and **import them into the new launcher**. This is the best way that we suggest using to migrate instances.
+
+## Instance Migration
 
 1) Open old GDLauncher
 2) Open new GDLauncher
@@ -14,3 +16,4 @@ When updating from **0.12.4** to **1.X.X**, the old launcher won't be removed, s
 6) If everything did go correctly, go to the old launcher -> settings and click "Clear All". After that, uninstall the old launcher.
 
 If export/import for some reasons didn't work, you can still migrate them by copying the files.
+## Manual Migration
