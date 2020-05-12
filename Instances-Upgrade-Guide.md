@@ -8,7 +8,7 @@ When updating from **0.12.4** to **1.X.X**, the old launcher won't be uninstalle
 
 If you are unsure what to do, **join our [Discord](https://discord.gg/4cGYzen) and ask for help!**
 
-## Automatic Migration
+## Automatic Migration (only for forge/modpacks)
 
 1) Open old GDLauncher
 2) Open new GDLauncher
@@ -17,11 +17,12 @@ If you are unsure what to do, **join our [Discord](https://discord.gg/4cGYzen) a
 5) Test every instance and make sure the migration went fine.
 6) If everything did go correctly, go to the old launcher -> settings and click "Clear All". After that, uninstall the old launcher.
 
-If export/import for some reasons didn't work, you can still migrate them by copying the files.
-## Manual Migration
+## Manual Migration for vanilla
+If export/import for some reasons didn't work or you have a vanilla instance, you can still migrate it by copying the files.
+
 1) Open old GDLauncher
 2) Open new GDLauncher
-3) For each instance in the old launcher, right click and select open folder. Then go ahead and copy the "saves" folder and "options.txt" file and paste them into a folder in your Desktop.
+3) Open the instance folder in the old launcher (right click and select open folder). Then go ahead and copy the "saves" folder and "options.txt" file and paste them into a folder in your Desktop.
 
 ### If it's a modpack
 4) Now go to the new launcher and create a new modpack with the same versions as before by clicking the + icon and select "Browse Modpacks", then look for the same modpack and install it
@@ -29,6 +30,8 @@ If export/import for some reasons didn't work, you can still migrate them by cop
 6) Paste the previously copied things in there ("saves" and "options.txt")
 
 ### If it's not a modpack
-4) Check the minecraft version of the old instance by right clicking it on the old launcher, and the forge version by going into "Manage"
+4) Check the minecraft version of the old instance by right clicking it on the old launcher, and the forge version (if any)  by going into "Manage"
 5) Go to the new launcher, click the + icon and select "Empty Instance". Now select the same versions and install the instance.
 6) Paste the previously copied things in there ("saves" and "options.txt")
+
+If everything did go correctly, go to the old launcher -> settings and click "Clear All". After that, uninstall the old launcher.
