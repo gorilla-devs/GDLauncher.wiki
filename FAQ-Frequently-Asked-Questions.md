@@ -55,7 +55,7 @@ https://support.microsoft.com/en-us/help/2977003/the-latest-supported-visual-c-d
 
 ---  
 
-### MacOS Java Auto Install  
+### MacOS Java Permission Denied
 This is the error:  
 ```
 ps stderr: /bin/sh: /Users/me/Library/Application Support/gdlauncher_next/java/8u242-b08/bin/java: Permission denied
