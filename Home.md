@@ -20,7 +20,11 @@ GDLauncher is a custom minecraft launcher focused on user experience and modding
   - Add instances to the download queue, they will automatically download one after the other.  
 ```
 ## 🎨 New features we want to add (are being worked on):
+```
+  - Change forge version.  
+  - Install FTB and other launchers packs.  
+  - Fabric exports.  
   - 
-  - 
+``` 
 
 
