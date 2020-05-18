@@ -27,7 +27,7 @@ Jump to instructions for:
 ## **Windows**  
 
 Go into GDLaunchers (GDL) **settings** (gear icon).  
-![GDL Main Window](img/settings-custom-java-path/gdlMainWindowExamples.png)  
+![GDL Main Window](img/main-window/main-window-overview.png)  
 
 ---  
 
@@ -39,7 +39,7 @@ If you get a crash message at this point, simply logout and back into GDLauncher
 Go to the java tab on the left.  
 Click the toggle button on the right side of **Autodetect Java Path** to its off (grey) position.  
  
-![GDL Toggle Java Auto Detect](img/settings-custom-java-path/javaTabToggleAutodetect.png)  
+![GDL Toggle Java Auto Detect](img/settings-custom-java-path/settings-java-toggle-custom-java.png)  
 
 A new section will show up just below it called **Java Custom Path**.  
 Click the blue folder icon on the right side.  
@@ -50,7 +50,7 @@ In our case it should be similar to:
 `C:\Program Files\AdoptOpenJDK\<jdk|jre>-<version_number>-hotspot\`  
 Go to the **bin** folder inside of that folder.  
 Then finally select the **java** executable and click open.  
-![Java Browser](img/settings-custom-java-path/gdlJavaTabJavaBrowserWindow.png)  
+![Java Browser](img/gdlJavaTabJavaBrowserWindow.png)  
 
 The full path inside the input box, just left of the blue button we pressed should look similar to this:  
 `C:\Program Files\AdoptOpenJDK\jdk-8.0.242.08-hotspot\bin\java.exe`  
@@ -64,7 +64,7 @@ The full path inside the input box, just left of the blue button we pressed shou
 ## **MacOS**  
 
 Go into GDLaunchers (GDL) **settings** (gear icon).  
-![GDL Main Window](img/settings-custom-java-path/gdlMainWindowExamples.png)  
+![GDL Main Window](img/main-window/main-window-overview.png)  
 
 ---  
 
@@ -113,7 +113,7 @@ Most likely you will only have one folder there with **adoptopenjdk** in the nam
 ## **Linux**  
 
 Go into GDLaunchers (GDL) **settings** (gear icon).  
-![GDL Main Window](img/settings-custom-java-path/gdlMainWindowExamples.png)  
+![GDL Main Window](img/main-window/main-window-overview.png)  
 
 ---  
 

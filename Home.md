@@ -2,11 +2,11 @@
 GDLauncher is a custom minecraft launcher focused on user experience and modding. If you wanna know more, click [here](https://github.com/gorilla-devs/GDLauncher/blob/master/README.md).
 ### Download -> [GDLauncher Latest Release](https://github.com/gorilla-devs/GDLauncher/releases/latest)  
 
-![HomeScreen](img/home/main-window.png)  
+![HomeScreen](img/main-window/main-window.png)  
 
-![HomeScreen](img/home/main-window-hover.png)  
+![HomeScreen](img/main-window/main-window-hover.png)  
 
-![HomeScreen](img/home/main-window-overview.png)  
+![HomeScreen](img/main-window/main-window-overview.png)  
 
 ### Existing features:  
 ```
