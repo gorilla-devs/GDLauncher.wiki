@@ -6,6 +6,8 @@ GDLauncher is a custom minecraft launcher focused on user experience and modding
 
 ![HomeScreen](img/home/main-window-hover.png)  
 
+![HomeScreen](img/home/main-window-overview.png)  
+
 ### Existing features:  
 ```
   - Java Autorunner. (You don't need to have java installed, a suitable version will be downloaded automatically)  
