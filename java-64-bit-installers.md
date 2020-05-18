@@ -105,19 +105,7 @@ Run the installer.
 
 Note the **Location**(path) the installer shows it is going to use. You will need this later in GDLaunchers settings.  
 
-Default install **location**(path) should look close to this path:   
-`/Library/Java/JavaVirtualMachines/adoptopenjdk-<version>.<jdk|jre>/`  
-![appleJavaLocation1of2](img/check-java-version/appleJavaLocation1of2.png)  
-![appleJavaLocation2of2](img/check-java-version/appleJavaLocation2of2.png)  
-
-The full file path to your Java will look like this:  
-`/Library/Java/JavaVirtualMachines/adoptopenjdk-<version>.<jdk|jre>/Contents/Home/bin/java`  
-
-Mine looks like this:  
-`/Library/Java/JavaVirtualMachines/adoptopenjdk-8.jdk/Contents/Home/bin/java`  
-
-Next steps:  
-[Change java path in GDLauncher][CustomPath#macos]  
+Next step: [Change java path in GDLauncher][CustomPath#macos]  
 
 ---  
 
