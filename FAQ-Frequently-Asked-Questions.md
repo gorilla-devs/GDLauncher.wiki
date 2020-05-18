@@ -90,7 +90,31 @@ Sorry about that miss hap. We will get it fixed as soon as we can.
 
 ---  
 
-Q: What is GDLauncher Next?  
+### Sign into Minecraft without using GDLauncher   
+
+Can I sign into Minecraft without putting my email/username and password into GDL?
+
+First off you trust GDL to download and manipulate files on your computer but not to log you in? (TOLoneWolf)  
+
+With that out of the way, yes you can sign in without using GDL.
+
+Login to the vanilla launcher first.  
+![login window](img/main-window/login/vanilla-launcher-login.png)  
+
+Once your signed in and to this point in the vanilla launcher you can exit out and start GDL.  
+![login window](img/main-window/login/vanilla-launcher-login-done.png)  
+
+This window will now get skipped after a second, and take you to the main window of gdl.  
+![login window](img/main-window/login/gdl-first-login.png)  
+
+How does it do this?  
+
+The vanilla launcher keeps your auth token after you login in the .Minecraft directory in the file launcher_profiles.json, GDL simply reads this in and uses it. If you login on another computer it will revoke the auth token and generate a new one on that computer.  
+
+---  
+
+### What is GDLauncher Next  
+
 A: GDLauncher Next is the codename of our rewrite of GDLauncher to bring tons of new features for you.  
 
 ---  
