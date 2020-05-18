@@ -23,8 +23,8 @@ Check the **[Console >_][ConsoleAndLog]** and compare the error to the ones list
 
 If you provide answers to these **basic** questions, 
 it will make it easier for others to provide better answers to your questions / help requests sooner with less back and forth questions/answers.
-  - Describe your issue as best as you can (hard right).  
-  - What Operating System (**OS**) are you using?  Windows, MacOS, Linux.
+  - Describe your issue as best as you can   
+  - What Operating System (**OS**) are you using?  Windows, MacOS, Linux.  
   - Please provide a copy of the **Full** [GDLauncher log][ConsoleAndLog].  
   - If you are trying to use a modpack:  
     - what is the name of the pack?  
@@ -40,28 +40,38 @@ it will make it easier for others to provide better answers to your questions / 
     - Did you get an error message in the [Console][ConsoleAndLog]?  
 
 ---  
----  
 
 ## FAQ - New GDLauncher version is out time for new FAQs....
 
+---  
 
-### MacOS Issue - Auto installed java has incorrect permissions to run.
+### MacOS Java Auto Install  
 ```
 ps stderr: /bin/sh: /Users/me/Library/Application Support/gdlauncher_next/java/8u242-b08/bin/java: Permission denied
 ```
+There are a couple ways to fix this.
 
-Open an terminal window and running this command (replace <YOURNAME> with your user account name) should allow GDL to run this java.  
-```
-chmod 755 "/Users/<YOUNAME>/Library/Application Support/gdlauncher_next/java/8u242-b08/bin/java"
-```
-Any instances installed (including ones auto imported from previous gdl version) before this change was made will have to be re-addded if they are a forge version higher then 1.12.2.  
-The reason is after 1.12.2 MinecraftForge has to run a patch process using the java install. Which it could not do before since we needed to fix the permissions on java.
-Sorry about that miss hap. We will get it fixed as soon as we can.    
+ - Set it manually to the previous java **8** hotspot install you had from using GDL.  
+ - Opening a terminal window and run this command to fix the permissions on the java GDL just downloaded (It was suppose to do that it self. oops).  
 
-If you had installed AdobtOpenJDK manually for the previous version you can use that instead as well. It will be at this path:  
+(replace `<YOUR_NAME>` with your MacOS user account name)  
+```
+chmod 755 "/Users/<YOUR_NAME>/Library/Application Support/gdlauncher_next/java/8u242-b08/bin/java"
+```
+
+If you installed AdobtOpenJDK manually for the previous version of GDL you can use.  
+It will be at this path:  
 ```
 /Library/Java/JavaVirtualMachines/adoptopenjdk-8.jdk/Contents/Home/bin/java
 ```
+
+Any instances installed (including the ones auto imported from the previous gdl version) before this change was made will have to be re-addded if they are a forge version higher then 1.12.2.  
+The reason is after 1.12.2 MinecraftForge has to run a patch process using the java install. Which it could not do before since we needed to fix the permissions on java.
+Sorry about that miss hap. We will get it fixed as soon as we can.  
+
+---  
+
+---  
 
 #### Minecraft Logs
 Right click on the instance you want to open the folder for, a contexual menu will appear and select **open folder**.  
