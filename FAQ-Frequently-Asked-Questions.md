@@ -16,6 +16,7 @@ Check the dev tools **[Console >_ (click me)][ConsoleAndLog]** for an error mess
   - [Provide Information for us to help you better](#what-we-need-to-know-to-help-you)  
   - [GDL - View Console / Log][ConsoleAndLog]  
   - [Java Installer Sources][JavaInstallers]  
+  - [Sign into Minecraft without using GDLauncher](#sign-into-minecraft-without-using-gdlauncher)
 
 #### Error Sections:
   - [Windows - Javascript Error](#windows-javascript-error)
@@ -104,7 +105,7 @@ Login to the vanilla launcher first.
 Once your signed in and to this point in the vanilla launcher you can exit out and start GDL.  
 ![login window](img/main-window/login/vanilla-launcher-login-done.png)  
 
-This window will now get skipped after a second, and take you to the main window of gdl.  
+This window will now get skipped after a second, and take you to the main window of gdl (restart required if you had it open).  
 ![login window](img/main-window/login/gdl-first-login.png)  
 
 How does it do this?  
