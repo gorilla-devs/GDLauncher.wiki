@@ -45,7 +45,18 @@ it will make it easier for others to provide better answers to your questions / 
 
 ---  
 
+### Windows Javascript Error
+
+Q: When Executing the launcher on Windows it errors?  
+A: GDLauncher uses Visual C++ 2015 which you can download here:  
+https://support.microsoft.com/en-us/help/2977003/the-latest-supported-visual-c-downloads  
+
+![](img/faq-frequently-asked-questions/javascript-error-missing-cplusplus2015.png)  
+
+---  
+
 ### MacOS Java Auto Install  
+This is the error:  
 ```
 ps stderr: /bin/sh: /Users/me/Library/Application Support/gdlauncher_next/java/8u242-b08/bin/java: Permission denied
 ```
@@ -70,6 +81,9 @@ The reason is after 1.12.2 MinecraftForge has to run a patch process using the j
 Sorry about that miss hap. We will get it fixed as soon as we can.  
 
 ---  
+
+Q: What is GDLauncher Next?  
+A: GDLauncher Next is the codename of our rewrite of GDLauncher to bring tons of new features for you.  
 
 ---  
 
