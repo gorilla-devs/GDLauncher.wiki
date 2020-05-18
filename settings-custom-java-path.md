@@ -3,13 +3,13 @@
 ---  
 
 [//]: # "Internal Link List below:"
-[faq_settings_crash]: FAQ-Frequently-Asked-Questions#crash-when-opening-settings
+[java-64-bit-installers]: java-64-bit-installers
 
 ---  
 
 You will need **Java 8 Hotspot 64-bit**.  
 Please see this link for installers:  
-[Java 64-bit Installers](java-64-bit-installers)  
+[Java 64-bit Installers][java-64-bit-installers]   
 
 --- 
 
@@ -78,4 +78,5 @@ If using the button navigate to the folder where **java** is installed in the wi
 Your path should be similar to:  
 `/usr/share/java/`  
 
-Use the package manager your distro has to install java if you want a different jdk/jre.
+Use the package manager your distro has to install java if you need a different one:  
+[Java 64-bit Installers][java-64-bit-installers]
