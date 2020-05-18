@@ -23,73 +23,60 @@
 
 #### Context Menu  
 
-![](img/main-window/instance/instance-context-menu.png)  
-![](img/main-window/instance/instance-context-menu-export.png)  
-![](img/main-window/instance/instance-context-menu-kill.png)  
+![Context Menu](img/main-window/instance/instance-context-menu.png)  
+![Context Menu - export](img/main-window/instance/instance-context-menu-export.png)  
+![Context Menu - kill](img/main-window/instance/instance-context-menu-kill.png)  
 
 ---  
 
 #### Instance Export  
 
-![](img/main-window/instance/instance-export-part-1.png)  
-![](img/main-window/instance/instance-export-part-2.png)  
-![](img/main-window/instance/instance-export-part-3.png)  
+![Export CurseForge 1 of 3](img/main-window/instance/instance-export-part-1.png)  
+![Export CurseForge 2 of 3](img/main-window/instance/instance-export-part-2.png)  
+![Export CurseForge 3 of 3](img/main-window/instance/instance-export-part-3.png)  
 
 ---  
 
 ### Instance Logo  
 
-![](img/main-window/instance/instance-manage-logo-browse.png)  
-![](img/main-window/instance/instance-manage-logo-change.png)  
-![](img/main-window/instance/instance-manage-logo-delete.png)  
+![Logo - change](img/main-window/instance/instance-manage-logo-change.png)  
+![Logo - select](img/main-window/instance/instance-manage-logo-browse.png)  
+![Logo - delete](img/main-window/instance/instance-manage-logo-delete.png)  
 
 ---  
 
 ### Instance Manager  
 
-![](img/main-window/instance/instance-manage-overview.png)  
-![](img/main-window/instance/instance-manage-modpack.png)  
-![](img/main-window/instance/instance-manage-mods.png)  
-![](img/main-window/instance/instance-manage-notes.png)  
-![](img/main-window/instance/instance-manage-screenshots.png)  
+![Instance Manager - overview](img/main-window/instance/instance-manage-overview.png)  
+![Instance Manager - mods](img/main-window/instance/instance-manage-mods.png)  
+![Instance Manager - modpack](img/main-window/instance/instance-manage-modpack.png)  
+![Instance Manager - notes](img/main-window/instance/instance-manage-notes.png)  
+![Instance Manager - screenshots](img/main-window/instance/instance-manage-screenshots.png)  
 
 ---  
 
 #### Instance Generic  
 
-![](img/main-window/instance/show-installing-instance.png)  
+![Instance Generic](img/main-window/instance/show-installing-instance.png)  
 
 ---  
 
 ### Java Installer
 
-![](img/main-window/java-installer/installing-java.png)  
-![](img/main-window/java-installer/java-setup-auto-or-manual.png)  
+![Java Installer](img/main-window/java-installer/java-setup-auto-or-manual.png)  
+![Java Installer](img/main-window/java-installer/installing-java.png)  
 
 ---  
 
 ### New Instances
 
-![](img/main-window/login/gdl-first-login.png)  
-![](img/main-window/login/vanilla-launcher-login.png)  
-![](img/main-window/login/vanilla-launcher-login-done.png)  
+![login window](img/main-window/login/vanilla-launcher-login.png)  
+![login window](img/main-window/login/vanilla-launcher-login-done.png)  
+![login window](img/main-window/login/gdl-first-login.png)  
 
 ---  
 
-#### New Empty
-
-![](img/main-window/new/modpack-browser.png)  
-![](img/main-window/new/modpack-browser-hover.png)  
-
----  
-
-#### New Import
-
-![](img/main-window/new/new-import-zip.png)  
-
----  
-
-#### New Zip
+#### New Empty Instance
 
 ![](img/main-window/new/new-instance-fabric.png)  
 ![](img/main-window/new/new-instance-forge.png)  
@@ -97,12 +84,20 @@
 
 ---  
 
-### Settings 
+#### New From CurseForge Modpack
 
-![](img/main-window/settings/changelog-display.png)  
-![](img/main-window/settings/minecraft-news-slider.png)  
+![CurseForge Modpack](img/main-window/new/modpack-browser.png)  
+![CurseForge Modpack - Hover](img/main-window/new/modpack-browser-hover.png)  
 
 ---  
+
+#### New Import
+
+![Import CurseForge Zip](img/main-window/new/new-import-zip.png)  
+
+---  
+
+### Settings 
 
 #### Settings General
 
@@ -115,5 +110,12 @@
 ![](img/main-window/settings/settings-java-custompath.png)  
 ![](img/main-window/settings/settings-java-tab.png)  
 ![](img/main-window/settings/)  
+
+---  
+
+#### Settings generic  
+
+![](img/main-window/settings/changelog-display.png)  
+![](img/main-window/settings/minecraft-news-slider.png)  
 
 ---  
