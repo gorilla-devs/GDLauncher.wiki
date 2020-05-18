@@ -54,6 +54,10 @@ it will make it easier for others to provide better answers to your questions / 
 Q: When Executing the launcher on Windows it errors?  
 A: GDLauncher uses Visual C++ 2015 which you can download here:  
 https://support.microsoft.com/en-us/help/2977003/the-latest-supported-visual-c-downloads  
+You might need both:  
+`vc_redist.x86.exe`  
+`vc_redist.x64.exe`  
+under the `Visual Studio 2015, 2017 and 2019` heading.  
 
 ![](img/faq-frequently-asked-questions/javascript-error-missing-cplusplus2015.png)  
 
