@@ -6,7 +6,8 @@ GDLauncher is a custom minecraft launcher focused on user experience and modding
 
 ![HomeScreen](img/home/main-window-hover.png)  
 
-### Features:  
+### Existing features:  
+```
   - Java Autorunner. (You don't need to have java installed, a suitable version will be downloaded automatically)  
   - Log console. Always know what's happening  
   - It's as easy as pie to install either the vanilla game and to install forge. No further action from the user is required.  
@@ -15,7 +16,7 @@ GDLauncher is a custom minecraft launcher focused on user experience and modding
   - Import and export modpacks from and to the TwitchApp launcher.  
   - Keep track of the time you played each instance.  
   - Add instances to the download queue, they will automatically download one after the other.  
-
+```
 ## 🎨 New features we want to add (are being worked on):
   - 
   - 
