@@ -13,26 +13,8 @@ Please see this link for installers:
 
 --- 
 
-Jump to instructions for:
-- [Windows](#windows)  
-- [MacOS](#macos)  
-- [Linux](#linux)  
-
----  
-
-<br />
-<br />
-<br />
-
-## **Windows**  
-
 Go into GDLaunchers (GDL) **settings** (gear icon).  
 ![GDL Main Window](img/main-window/main-window-overview.png)  
-
----  
-
-If you get a crash message at this point, simply logout and back into GDLauncher.    
-[Crash When Opening Settings][faq_settings_crash]  
 
 ---  
 
@@ -41,98 +23,59 @@ Click the toggle button on the right side of **Autodetect Java Path** to its off
  
 ![GDL Toggle Java Auto Detect](img/settings-custom-java-path/settings-java-toggle-custom-java.png)  
 
-A new section will show up just below it called **Java Custom Path**.  
-Click the blue folder icon on the right side.  
-![Browse For Java Button](img/settings-custom-java-path/gdlJavaTabCustomJavaPath.png)  
+A new input box will be displayed with a folder button next to it.  
 
-Navigate to the folder where **java** is installed in the window that just opened.  
-In our case it should be similar to:  
+You can ether:  
+- Type/paste the full path of the executable(Java) in the dark blue input box area.  
+- Click the blue folder icon on the right side, and navigate to it.  
+
+From here the steps are a little different depending on your operating system (OS).
+
+**Jump to OS specific instructions:**
+- [Windows](#windows)  
+- [MacOS](#macos)  
+- [Linux](#linux)  
+
+---  
+
+## **Windows**  
+
+If using the button navigate to the folder where **java** is installed in the window that opens.  
+Your path should be similar to:  
 `C:\Program Files\AdoptOpenJDK\<jdk|jre>-<version_number>-hotspot\`  
-Go to the **bin** folder inside of that folder.  
+Go to the **bin** folder inside of `<jdk|jre>-<version_number>-hotspot`.  
 Then finally select the **java** executable and click open.  
-![Java Browser](img/gdlJavaTabJavaBrowserWindow.png)  
 
-The full path inside the input box, just left of the blue button we pressed should look similar to this:  
+The contents of the input box, just left of the button we pressed should look similar to this:  
 `C:\Program Files\AdoptOpenJDK\jdk-8.0.242.08-hotspot\bin\java.exe`  
 
 ---  
 
-<br />
-<br />
-<br />
+## **MacOS**
 
-## **MacOS**  
-
-Go into GDLaunchers (GDL) **settings** (gear icon).  
-![GDL Main Window](img/main-window/main-window-overview.png)  
-
----  
-
-If you get a crash message at this point, simply logout and back into GDLauncher.    
-[Crash When Opening Settings][faq_settings_crash]  
-
----  
-
-Go to the java tab on the left.  
-Click the toggle button on the right side of **Autodetect Java Path** to its off (grey) position.  
- 
-![GDL Toggle Java Auto Detect](img/settings-custom-java-path/javaTabToggleAutodetect.png)  
-
-A new section will show up just below it called **Java Custom Path**.  
-Click the blue folder icon on the right side.  
-A new window will show. Use this to select the **java** file inside:  
+If using the button navigate to the folder where **java** is installed in the window that opens.  
+Your path should be similar to:  
 `/Library/Java/JavaVirtualMachines/adoptopenjdk-<version>.<jdk|jre>/Contents/Home/bin`  
 `<version>` and `<jdk|jre>` are place holders.  
 
-This is what my path to java looks like when i am finished:  
+This is what my path is (and at the time of writing this is what all adoptopenjdk-8 will be):  
 `/Library/Java/JavaVirtualMachines/adoptopenjdk-8.jdk/Contents/Home/bin/java`  
-You should end up with a similar path if not the same path.  
-![Browse For Java Button](img/settings-custom-java-path/gdlJavaTabCustomJavaPath.png)  
 
-Folders of different Java versions should be found here in this folder:  
+<br />  
+
+If you have different Java versions installed that you want to use, they should be here:  
 `/Library/Java/JavaVirtualMachines/`  
-Most likely you will only have one folder there with **adoptopenjdk** in the name.
-![appleJavaLocation1of2](img/check-java-version/appleJavaLocation1of2.png)  
-![appleJavaLocation2of2](img/check-java-version/appleJavaLocation2of2.png)  
-
-
-
-
-
-
-
-
-[Example paths for mac java can be found here atm](check-java-version#macos-java-locations)  
+Open any of the folders inside this one and then into the follow folders:  
+`Contents/Home/bin`
+and select the file:  
+`java`  
 
 ---  
 
-<br />
-<br />
-<br />
+## **Linux**
 
-## **Linux**  
+If using the button navigate to the folder where **java** is installed in the window that opens.  
+Your path should be similar to:  
+`/usr/share/java/`  
 
-Go into GDLaunchers (GDL) **settings** (gear icon).  
-![GDL Main Window](img/main-window/main-window-overview.png)  
-
----  
-
-If you get a crash message at this point, simply logout and back into GDLauncher.    
-[Crash When Opening Settings][faq_settings_crash]  
-
----  
-
-Go to the java tab on the left.  
-Click the toggle button on the right side of **Autodetect Java Path** to its off (grey) position.  
- 
-![GDL Toggle Java Auto Detect](img/settings-custom-java-path/javaTabToggleAutodetect.png)  
-
-A new section will show up just below it called **Java Custom Path**.  
-
-This is where you will set which java GDL will use.
-
-You can ether:  
-1. Type/paste the full path of the executable(Java) in the dark blue input box area.  
-2. Click the blue folder icon on the right side, and navigate to it.  
-
----  
+Use the package manager your distro has to install java if you want a different jdk/jre.
