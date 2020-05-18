@@ -10,7 +10,7 @@
 
 ## [First time using GDLauncher, click here.][JavaInstallers]  
 
-Check the **[Console >_][ConsoleAndLog]** and compare the error to the ones listed below.  
+Check the dev tools **[Console >_ (click me)][ConsoleAndLog]** for an error message it seams to have stopped working.  
 
 #### Section Links:  
   - [Provide Information for us to help you better](#what-we-need-to-know-to-help-you)  
