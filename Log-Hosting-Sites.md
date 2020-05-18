@@ -14,9 +14,12 @@ Instead upload it to one of the hosts listed below and copy the URL that is in y
    - https://paste.feed-the-beast.com/  
    - https://paste.dimdev.org/  
 
+
+### Example:
+
 Open a log site from the list above. going to use [hastebin.com](https://hastebin.com/) for this example.  
-![Empty Log Paste](img/console-and-log/exampleLogEmpty.png)  
-![A Valid Log Link](img/console-and-log/exampleLog.png)
+![Empty Log Paste](img/log-hosting-sites/exampleLogEmpty.png)  
+![A Valid Log Link](img/log-hosting-sites/exampleLog.png)
 
 Then just paste that URL into your message to share it.
 

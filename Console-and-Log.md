@@ -3,8 +3,8 @@
 
 ### **Console Window**  
 
-On the very top left of the launcher is `>_`  
-Clicking on this icon will open the "Developer Tools" window which has a "Console" tab.  
+On the very top left (right side on MacOS) of the launcher is `>_`  
+Clicking on this icon will open the "Developer Tools". 
 <br />  
 
 ![Open Dev Tools](img/console-and-log/dev-tools.png)  
@@ -15,15 +15,18 @@ Next click on the "Console" tab in the window that appears as shown.
 
 ![Switch To Console Tab](img/console-and-log/dev-tools-console.png)  
 
-This shows a live view of any log messages that have happened since GDL was opend.  
+This shows a live view of any log messages that have happened since GDL started running.  
 
 ---  
 
 ### Console Copy Full Log
 
-You can select all the text in the console by:  
-Clicking on one of the lines in the console and then **ctrl+A**, **ctrl+C** (**Command+A**, **Command+C** MacOS).  
-Then **ctrl+V** (**Command+V** MacOS) into the paste websites text area.  
+You can select all the text in the console window by:  
+ - Clicking on one of the lines in the console.  
+ - **ctrl+A** then, **ctrl+C** (**Command+A**, **Command+C** MacOS).  
+
+Then **ctrl+V** (**Command+V** MacOS) into one of the log hosting websites listed here: [Log Hosts](Log-Hosting-Sites).  
+
 
 ---  
 
@@ -32,6 +35,8 @@ Then **ctrl+V** (**Command+V** MacOS) into the paste websites text area.
 <br />  
 
 ### **Log file location**  
+
+GDL stores it's log file the the below locations:
 
 The File might show up as `log` or `log.log` depending on your systems settings.  
  - Windows: `%APPDATA%\GDLauncher\log.log`  
