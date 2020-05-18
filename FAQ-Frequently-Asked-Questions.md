@@ -12,10 +12,14 @@
 
 Check the dev tools **[Console >_ (click me)][ConsoleAndLog]** for an error message it seams to have stopped working.  
 
-#### Section Links:  
+#### Guide Sections:  
   - [Provide Information for us to help you better](#what-we-need-to-know-to-help-you)  
-  - [GDL - View Console Log][ConsoleAndLog]  
+  - [GDL - View Console / Log][ConsoleAndLog]  
   - [Java Installer Sources][JavaInstallers]  
+
+#### Error Sections:
+  - [Windows - Javascript Error](#windows-javascript-error)
+  - [MacOS - Java Permission Denied](#macos-java-permission-denied)  
 
 ---  
 
