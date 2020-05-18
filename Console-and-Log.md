@@ -7,13 +7,13 @@ On the very top left of the launcher is `>_`
 Clicking on this icon will open the "Developer Tools" window which has a "Console" tab.  
 <br />  
 
-![Open Dev Tools](img/console-and-log/openDevTools.png)  
+![Open Dev Tools](img/console-and-log/dev-tools.png)  
 
 <br />  
 
 Next click on the "Console" tab in the window that appears as shown.  
 
-![Switch To Console Tab](img/console-and-log/switchToConsoleTab.png)  
+![Switch To Console Tab](img/console-and-log/dev-tools-console.png)  
 
 This shows a live view of any log messages that have happened since GDL was opend.  
 
