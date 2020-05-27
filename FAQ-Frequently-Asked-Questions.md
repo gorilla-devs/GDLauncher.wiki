@@ -152,3 +152,27 @@ Some other uncommon errors.
 [Uncommon Errors](Uncommon-Errors)
 
 ---  
+
+### Discord Rich Presence (RPC)
+
+Question:  
+I want Discord to show (modpack, server name, dimension) I am in. How would I do this?    
+
+Answer:  
+GDLauncher would only be able to show the modpack your in (currently it does not do this).  
+That is the extent it would be able to, because it does not have access to any of the other stuff from inside minecraft.  
+
+You can disable GDL's version of Discord RPC and use a Minecraft mod instead which can provide this extra bit of details required.  
+
+
+Look on CurseForge for one:  
+https://www.curseforge.com/minecraft/mc-mods/search?category=&search=Discord  
+
+Here a few from CurseForge that can do this:  
+https://www.curseforge.com/minecraft/mc-mods/custom-discordrpc  
+https://www.curseforge.com/minecraft/mc-mods/craftpresence  
+https://www.curseforge.com/minecraft/mc-mods/discordrpc  
+https://www.curseforge.com/minecraft/mc-mods/discordrp  
+https://www.curseforge.com/minecraft/mc-mods/minecord  
+
+---  
