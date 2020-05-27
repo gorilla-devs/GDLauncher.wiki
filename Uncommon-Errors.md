@@ -71,6 +71,7 @@ Removing the options set inside this variable / remove the variable entirely wil
  - In both the "User variables for User" and "System variables" check for "_JAVA_OPTIONS".  
  - select it and delete it.  
 
+---  
 
 
 
