@@ -51,6 +51,26 @@ https://www.minecraftforge.net/forum/topic/78869-help-forge-1144-crashing/
 
 ---  
 
+### Minecraft not using RAM settings  
+
+Problem:  
+I have changed the maximum RAM setting in GDL but Minecraft just does not use it.  
+
+Possible issue:  
+Java has this environment variable option called: "_JAVA_OPTIONS".  
+Anything set inside it will override all parameters passed to java on start (aka Xmx, Xms, etc).  
+
+Removing the options set inside this variable / remove the variable entirely will fix this. Possible system restart required for changes to take affect.
+
+#### Windows  
+ - Windows start menu.  
+ - type "This PC".  
+ - Right click "This PC".  
+ - Click "Advanced System Settings".  
+ - Click "Environment Variables".  
+ - In both the "User variables for User" and "System variables" check for "_JAVA_OPTIONS".  
+ - select it and delete it.  
+
 
 
 

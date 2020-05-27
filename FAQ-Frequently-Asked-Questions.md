@@ -147,3 +147,8 @@ From here you can easily find:
 - **crash-reports** folder should contain a log file with the reason it crashed with out all the extra junk.  
 
 ---  
+
+Some other uncommon errors.  
+[Uncommon Errors](Uncommon-Errors)
+
+---  
