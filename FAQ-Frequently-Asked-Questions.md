@@ -19,7 +19,7 @@ Check the dev tools **[Console >_ (click me)][ConsoleAndLog]** for an error mess
   - [Sign into Minecraft without using GDLauncher](#sign-into-minecraft-without-using-gdlauncher)
 
 #### Error Sections:
-  - [Windows - Javascript Error](#windows-javascript-error)
+  - [Windows - JavaScript Error](#windows-javascript-error)
   - [MacOS - Java Permission Denied](#macos-java-permission-denied)  
 
 ---  
@@ -50,7 +50,7 @@ it will make it easier for others to provide better answers to your questions / 
 
 ---  
 
-### Windows Javascript Error
+### Windows JavaScript Error
 
 Q: When Executing the launcher on Windows it errors?  
 A: GDLauncher uses Visual C++ 2015 which you can download here:  
@@ -79,7 +79,7 @@ There are a couple ways to fix this.
 chmod 755 "/Users/<YOUR_NAME>/Library/Application Support/gdlauncher_next/java/8u242-b08/bin/java"
 ```
 
-If you installed AdobtOpenJDK manually for the previous version of GDL you can use.  
+If you installed AdoptOpenJDK manually for the previous version of GDL you can use.  
 It will be at this path:  
 ```
 /Library/Java/JavaVirtualMachines/adoptopenjdk-8.jdk/Contents/Home/bin/java
@@ -114,6 +114,25 @@ The vanilla launcher keeps your auth token after you login in the .Minecraft dir
 
 ---  
 
+### How to update a CurseForge modpack  
+
+- Right click the modpack instance.  
+- Select Manage.  
+- Switch to the modpack tab.  
+- Select the version from the dropdown menu at the top.  
+- Click switch version on the bottom.  
+
+<details>
+<summary>Images of menus</summary>
+
+![Context Menu](img/main-window/instance/instance-context-menu.png)  
+
+![Instance Manager - modpack](img/main-window/instance/instance-manage-modpack.png)  
+
+</details>
+
+---  
+
 ### What is GDLauncher Next  
 
 A: GDLauncher Next is the codename of our rewrite of GDLauncher to bring tons of new features for you.  
@@ -121,7 +140,7 @@ A: GDLauncher Next is the codename of our rewrite of GDLauncher to bring tons of
 ---  
 
 #### Minecraft Logs
-Right click on the instance you want to open the folder for, a contexual menu will appear and select **open folder**.  
+Right click on the instance you want to open the folder for, a contextual menu will appear and select **open folder**.  
 
 From here you can easily find:  
 - **logs** folder which will contain any logs minecraft makes when it runs.  
